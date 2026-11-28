@@ -1,0 +1,51 @@
+{
+  "dataset": "ULB credit card fraud (OpenML 1597), chronological 70/10/20 split (row order = time)",
+  "rows": {
+    "train": 199364,
+    "valid": 28481,
+    "test": 56962
+  },
+  "test_frauds": 75,
+  "logistic_regression": {
+    "pr_auc": 0.7147,
+    "roc_auc": 0.9764,
+    "recall_at_0.5pct_alerts": 0.84,
+    "value_recall_at_0.5pct_alerts": 0.6933
+  },
+  "lightgbm": {
+    "pr_auc": {
+      "mean": 0.7909,
+      "std": 0.0082
+    },
+    "roc_auc": {
+      "mean": 0.9861,
+      "std": 0.0027
+    },
+    "recall_at_0.5pct_alerts": {
+      "mean": 0.8267,
+      "std": 0.0109
+    },
+    "value_recall_at_0.5pct_alerts": {
+      "mean": 0.746,
+      "std": 0.0372
+    }
+  },
+  "lightgbm_amount_weighted": {
+    "pr_auc": {
+      "mean": 0.8025,
+      "std": 0.0063
+    },
+    "roc_auc": {
+      "mean": 0.9852,
+      "std": 0.0005
+    },
+    "recall_at_0.5pct_alerts": {
+      "mean": 0.8267,
+      "std": 0.0109
+    },
+    "value_recall_at_0.5pct_alerts": {
+      "mean": 0.7733,
+      "std": 0.0014
+    }
+  }
+}

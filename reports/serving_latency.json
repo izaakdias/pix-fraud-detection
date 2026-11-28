@@ -1,0 +1,23 @@
+{
+  "requests": 3000,
+  "state_warmup": {
+    "payments_replayed": 1561135,
+    "seconds": 10.8
+  },
+  "scoring_ms": {
+    "p50": 0.22,
+    "p95": 0.48,
+    "p99": 1.01
+  },
+  "http_in_process_ms": {
+    "p50": 1.97,
+    "p95": 3.08,
+    "p99": 5.69
+  },
+  "actions": {
+    "approve": 2967,
+    "step_up": 21,
+    "block": 12
+  },
+  "note": "one process, Apple-silicon laptop; HTTP via FastAPI TestClient (no network)"
+}
