@@ -1,0 +1,10 @@
+._*
+.DS_Store
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+data/
+artifacts/
+reports/run_all.log
