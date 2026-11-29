@@ -39,7 +39,7 @@ the limit (8%). Both legit users and fraudsters respect it, and the tests check 
 
 - A victim reports through MED with probability 50–90%, depending on the typology. The report arrives after a
   lognormal delay with a median of ~30h (~9h for account takeover, because a stolen account gets noticed fast).
-- 0.02% of legit payments get a false report ("friendly fraud"), mostly at popular merchants.
+- 0.02% of legit payments get a false report ("friendly fraud"), drawn uniformly from all legit payments, so popular merchants collect the most.
 - At the training cutoff (day 42), only ~70% of training-window frauds and ~60% of last-week frauds are known.
 
 ## What bank 0 can see
