@@ -1,0 +1,3603 @@
+{
+  "question": "How fast does the model recover after the rings change tactics?",
+  "summary_main_seeds": {
+    "static": {
+      "recall_before_drift": {
+        "mean": 0.8724,
+        "std": 0.0198
+      },
+      "recall_after_drift": {
+        "mean": 0.7467,
+        "std": 0.022
+      },
+      "recall_first_3_days_after_drift": {
+        "mean": 0.7565,
+        "std": 0.0448
+      },
+      "pr_auc": {
+        "mean": 0.8698,
+        "std": 0.0159
+      }
+    },
+    "weekly": {
+      "recall_before_drift": {
+        "mean": 0.8746,
+        "std": 0.0241
+      },
+      "recall_after_drift": {
+        "mean": 0.7476,
+        "std": 0.0435
+      },
+      "recall_first_3_days_after_drift": {
+        "mean": 0.7331,
+        "std": 0.021
+      },
+      "pr_auc": {
+        "mean": 0.8652,
+        "std": 0.0243
+      }
+    },
+    "every_3_days": {
+      "recall_before_drift": {
+        "mean": 0.8688,
+        "std": 0.0176
+      },
+      "recall_after_drift": {
+        "mean": 0.7563,
+        "std": 0.0439
+      },
+      "recall_first_3_days_after_drift": {
+        "mean": 0.7423,
+        "std": 0.0519
+      },
+      "pr_auc": {
+        "mean": 0.8752,
+        "std": 0.0264
+      }
+    },
+    "daily": {
+      "recall_before_drift": {
+        "mean": 0.8737,
+        "std": 0.0209
+      },
+      "recall_after_drift": {
+        "mean": 0.76,
+        "std": 0.0372
+      },
+      "recall_first_3_days_after_drift": {
+        "mean": 0.7531,
+        "std": 0.0553
+      },
+      "pr_auc": {
+        "mean": 0.878,
+        "std": 0.02
+      }
+    },
+    "daily_mature2": {
+      "recall_before_drift": {
+        "mean": 0.8826,
+        "std": 0.019
+      },
+      "recall_after_drift": {
+        "mean": 0.7727,
+        "std": 0.025
+      },
+      "recall_first_3_days_after_drift": {
+        "mean": 0.7735,
+        "std": 0.0419
+      },
+      "pr_auc": {
+        "mean": 0.887,
+        "std": 0.0144
+      }
+    },
+    "daily_window21": {
+      "recall_before_drift": {
+        "mean": 0.8355,
+        "std": 0.0238
+      },
+      "recall_after_drift": {
+        "mean": 0.7094,
+        "std": 0.0338
+      },
+      "recall_first_3_days_after_drift": {
+        "mean": 0.7088,
+        "std": 0.0403
+      },
+      "pr_auc": {
+        "mean": 0.8269,
+        "std": 0.0224
+      }
+    }
+  },
+  "unseen_tactics_ablation": {
+    "static": {
+      "recall_before_drift": 0.984,
+      "recall_after_drift": 0.602,
+      "recall_first_3_days_after_drift": 0.482
+    },
+    "weekly": {
+      "recall_before_drift": 0.984,
+      "recall_after_drift": 0.582,
+      "recall_first_3_days_after_drift": 0.4
+    },
+    "every_3_days": {
+      "recall_before_drift": 0.976,
+      "recall_after_drift": 0.67,
+      "recall_first_3_days_after_drift": 0.418
+    },
+    "daily": {
+      "recall_before_drift": 0.976,
+      "recall_after_drift": 0.723,
+      "recall_first_3_days_after_drift": 0.455
+    },
+    "daily_mature2": {
+      "recall_before_drift": 0.992,
+      "recall_after_drift": 0.71,
+      "recall_first_3_days_after_drift": 0.491
+    },
+    "daily_window21": {
+      "recall_before_drift": 0.98,
+      "recall_after_drift": 0.7,
+      "recall_first_3_days_after_drift": 0.445
+    }
+  },
+  "per_dataset": {
+    "seed7": {
+      "rounds": 97,
+      "schedules": {
+        "static": {
+          "overall": {
+            "pr_auc": 0.870039972814794,
+            "recall_at_0.5pct_alerts": 0.8273657289002557,
+            "value_recall_at_0.5pct_alerts": 0.8581415517216364
+          },
+          "recall_before_drift": 0.8737201365187713,
+          "recall_after_drift": 0.7689161554192229,
+          "recall_first_3_days_after_drift": 0.7707006369426752,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 38,
+              "recall": 0.8947368421052632,
+              "value_recall": 0.8023111794025558
+            },
+            {
+              "day": 43,
+              "frauds": 51,
+              "recall": 0.8431372549019608,
+              "value_recall": 0.9742522691725376
+            },
+            {
+              "day": 44,
+              "frauds": 36,
+              "recall": 0.8333333333333334,
+              "value_recall": 0.8741911530709664
+            },
+            {
+              "day": 45,
+              "frauds": 19,
+              "recall": 0.9473684210526315,
+              "value_recall": 0.9611910827415798
+            },
+            {
+              "day": 46,
+              "frauds": 43,
+              "recall": 0.7674418604651163,
+              "value_recall": 0.8704680076645115
+            },
+            {
+              "day": 47,
+              "frauds": 41,
+              "recall": 0.9024390243902439,
+              "value_recall": 0.9720387466415231
+            },
+            {
+              "day": 48,
+              "frauds": 28,
+              "recall": 0.9285714285714286,
+              "value_recall": 0.9249859586583944
+            },
+            {
+              "day": 49,
+              "frauds": 37,
+              "recall": 0.9459459459459459,
+              "value_recall": 0.989294850905396
+            },
+            {
+              "day": 50,
+              "frauds": 58,
+              "recall": 0.7413793103448276,
+              "value_recall": 0.82948492629957
+            },
+            {
+              "day": 51,
+              "frauds": 43,
+              "recall": 0.7441860465116279,
+              "value_recall": 0.8295064578523741
+            },
+            {
+              "day": 52,
+              "frauds": 56,
+              "recall": 0.8214285714285714,
+              "value_recall": 0.796695269564769
+            },
+            {
+              "day": 53,
+              "frauds": 55,
+              "recall": 0.7272727272727273,
+              "value_recall": 0.7187905105952251
+            },
+            {
+              "day": 54,
+              "frauds": 54,
+              "recall": 0.7037037037037037,
+              "value_recall": 0.7318392325941425
+            },
+            {
+              "day": 55,
+              "frauds": 56,
+              "recall": 0.7857142857142857,
+              "value_recall": 0.7775702940732475
+            },
+            {
+              "day": 56,
+              "frauds": 46,
+              "recall": 0.7608695652173914,
+              "value_recall": 0.799938173591693
+            },
+            {
+              "day": 57,
+              "frauds": 65,
+              "recall": 0.7538461538461538,
+              "value_recall": 0.7626805235303586
+            },
+            {
+              "day": 58,
+              "frauds": 32,
+              "recall": 0.84375,
+              "value_recall": 0.8853852361678737
+            },
+            {
+              "day": 59,
+              "frauds": 24,
+              "recall": 0.9166666666666666,
+              "value_recall": 0.9316775500499538
+            }
+          ]
+        },
+        "weekly": {
+          "overall": {
+            "pr_auc": 0.8849813315249662,
+            "recall_at_0.5pct_alerts": 0.840153452685422,
+            "value_recall_at_0.5pct_alerts": 0.8906722454522006
+          },
+          "recall_before_drift": 0.8703071672354948,
+          "recall_after_drift": 0.7852760736196319,
+          "recall_first_3_days_after_drift": 0.732484076433121,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 38,
+              "recall": 0.8947368421052632,
+              "value_recall": 0.8023111794025558
+            },
+            {
+              "day": 43,
+              "frauds": 51,
+              "recall": 0.8431372549019608,
+              "value_recall": 0.9742522691725376
+            },
+            {
+              "day": 44,
+              "frauds": 36,
+              "recall": 0.8333333333333334,
+              "value_recall": 0.8741911530709664
+            },
+            {
+              "day": 45,
+              "frauds": 19,
+              "recall": 0.9473684210526315,
+              "value_recall": 0.9611910827415798
+            },
+            {
+              "day": 46,
+              "frauds": 43,
+              "recall": 0.7674418604651163,
+              "value_recall": 0.8704680076645115
+            },
+            {
+              "day": 47,
+              "frauds": 41,
+              "recall": 0.9024390243902439,
+              "value_recall": 0.9720387466415231
+            },
+            {
+              "day": 48,
+              "frauds": 28,
+              "recall": 0.9285714285714286,
+              "value_recall": 0.9249859586583944
+            },
+            {
+              "day": 49,
+              "frauds": 37,
+              "recall": 0.918918918918919,
+              "value_recall": 0.9808436334897709
+            },
+            {
+              "day": 50,
+              "frauds": 58,
+              "recall": 0.7413793103448276,
+              "value_recall": 0.8229957875435117
+            },
+            {
+              "day": 51,
+              "frauds": 43,
+              "recall": 0.6511627906976745,
+              "value_recall": 0.7999079678043302
+            },
+            {
+              "day": 52,
+              "frauds": 56,
+              "recall": 0.7857142857142857,
+              "value_recall": 0.8353356794298327
+            },
+            {
+              "day": 53,
+              "frauds": 55,
+              "recall": 0.8,
+              "value_recall": 0.8263558920004972
+            },
+            {
+              "day": 54,
+              "frauds": 54,
+              "recall": 0.7962962962962963,
+              "value_recall": 0.859069287914573
+            },
+            {
+              "day": 55,
+              "frauds": 56,
+              "recall": 0.8214285714285714,
+              "value_recall": 0.9691731813156464
+            },
+            {
+              "day": 56,
+              "frauds": 46,
+              "recall": 0.8695652173913043,
+              "value_recall": 0.8785697223231476
+            },
+            {
+              "day": 57,
+              "frauds": 65,
+              "recall": 0.7384615384615385,
+              "value_recall": 0.7501010854198464
+            },
+            {
+              "day": 58,
+              "frauds": 32,
+              "recall": 0.8125,
+              "value_recall": 0.8641162260934865
+            },
+            {
+              "day": 59,
+              "frauds": 24,
+              "recall": 0.9166666666666666,
+              "value_recall": 0.9316775500499538
+            }
+          ]
+        },
+        "every_3_days": {
+          "overall": {
+            "pr_auc": 0.8802713737553236,
+            "recall_at_0.5pct_alerts": 0.8286445012787724,
+            "value_recall_at_0.5pct_alerts": 0.8909719181109015
+          },
+          "recall_before_drift": 0.863481228668942,
+          "recall_after_drift": 0.7852760736196319,
+          "recall_first_3_days_after_drift": 0.732484076433121,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 38,
+              "recall": 0.8947368421052632,
+              "value_recall": 0.8023111794025558
+            },
+            {
+              "day": 43,
+              "frauds": 51,
+              "recall": 0.8431372549019608,
+              "value_recall": 0.9742522691725376
+            },
+            {
+              "day": 44,
+              "frauds": 36,
+              "recall": 0.8333333333333334,
+              "value_recall": 0.8741911530709664
+            },
+            {
+              "day": 45,
+              "frauds": 19,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 46,
+              "frauds": 43,
+              "recall": 0.7441860465116279,
+              "value_recall": 0.8080946922966996
+            },
+            {
+              "day": 47,
+              "frauds": 41,
+              "recall": 0.8536585365853658,
+              "value_recall": 0.9708569610097842
+            },
+            {
+              "day": 48,
+              "frauds": 28,
+              "recall": 0.9285714285714286,
+              "value_recall": 0.9249859586583944
+            },
+            {
+              "day": 49,
+              "frauds": 37,
+              "recall": 0.918918918918919,
+              "value_recall": 0.9808436334897709
+            },
+            {
+              "day": 50,
+              "frauds": 58,
+              "recall": 0.7068965517241379,
+              "value_recall": 0.7980452084050311
+            },
+            {
+              "day": 51,
+              "frauds": 43,
+              "recall": 0.7441860465116279,
+              "value_recall": 0.8707277622857583
+            },
+            {
+              "day": 52,
+              "frauds": 56,
+              "recall": 0.75,
+              "value_recall": 0.8961010826705396
+            },
+            {
+              "day": 53,
+              "frauds": 55,
+              "recall": 0.8,
+              "value_recall": 0.8932667109772773
+            },
+            {
+              "day": 54,
+              "frauds": 54,
+              "recall": 0.7962962962962963,
+              "value_recall": 0.8547188142300846
+            },
+            {
+              "day": 55,
+              "frauds": 56,
+              "recall": 0.7857142857142857,
+              "value_recall": 0.968105561309835
+            },
+            {
+              "day": 56,
+              "frauds": 46,
+              "recall": 0.8913043478260869,
+              "value_recall": 0.8814245768002427
+            },
+            {
+              "day": 57,
+              "frauds": 65,
+              "recall": 0.7384615384615385,
+              "value_recall": 0.7404259744440544
+            },
+            {
+              "day": 58,
+              "frauds": 32,
+              "recall": 0.84375,
+              "value_recall": 0.8663431633336077
+            },
+            {
+              "day": 59,
+              "frauds": 24,
+              "recall": 0.9166666666666666,
+              "value_recall": 0.9316775500499538
+            }
+          ]
+        },
+        "daily": {
+          "overall": {
+            "pr_auc": 0.8856755817139339,
+            "recall_at_0.5pct_alerts": 0.8337595907928389,
+            "value_recall_at_0.5pct_alerts": 0.8908572474506843
+          },
+          "recall_before_drift": 0.8839590443686007,
+          "recall_after_drift": 0.7852760736196319,
+          "recall_first_3_days_after_drift": 0.7707006369426752,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 38,
+              "recall": 0.8947368421052632,
+              "value_recall": 0.8023111794025558
+            },
+            {
+              "day": 43,
+              "frauds": 51,
+              "recall": 0.8627450980392157,
+              "value_recall": 0.97477363031232
+            },
+            {
+              "day": 44,
+              "frauds": 36,
+              "recall": 0.8888888888888888,
+              "value_recall": 0.9113970032713724
+            },
+            {
+              "day": 45,
+              "frauds": 19,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 46,
+              "frauds": 43,
+              "recall": 0.7674418604651163,
+              "value_recall": 0.8262387022827296
+            },
+            {
+              "day": 47,
+              "frauds": 41,
+              "recall": 0.9024390243902439,
+              "value_recall": 0.9720387466415231
+            },
+            {
+              "day": 48,
+              "frauds": 28,
+              "recall": 0.9285714285714286,
+              "value_recall": 0.9249859586583944
+            },
+            {
+              "day": 49,
+              "frauds": 37,
+              "recall": 0.918918918918919,
+              "value_recall": 0.9808436334897709
+            },
+            {
+              "day": 50,
+              "frauds": 58,
+              "recall": 0.7586206896551724,
+              "value_recall": 0.8141656748277496
+            },
+            {
+              "day": 51,
+              "frauds": 43,
+              "recall": 0.7441860465116279,
+              "value_recall": 0.8707277622857583
+            },
+            {
+              "day": 52,
+              "frauds": 56,
+              "recall": 0.8035714285714286,
+              "value_recall": 0.8398151768667437
+            },
+            {
+              "day": 53,
+              "frauds": 55,
+              "recall": 0.7818181818181819,
+              "value_recall": 0.8823299601458191
+            },
+            {
+              "day": 54,
+              "frauds": 54,
+              "recall": 0.7962962962962963,
+              "value_recall": 0.8547188142300846
+            },
+            {
+              "day": 55,
+              "frauds": 56,
+              "recall": 0.7142857142857143,
+              "value_recall": 0.9563975176416898
+            },
+            {
+              "day": 56,
+              "frauds": 46,
+              "recall": 0.8695652173913043,
+              "value_recall": 0.8785697223231476
+            },
+            {
+              "day": 57,
+              "frauds": 65,
+              "recall": 0.7384615384615385,
+              "value_recall": 0.7404259744440544
+            },
+            {
+              "day": 58,
+              "frauds": 32,
+              "recall": 0.84375,
+              "value_recall": 0.8969561066377734
+            },
+            {
+              "day": 59,
+              "frauds": 24,
+              "recall": 0.9166666666666666,
+              "value_recall": 0.9316775500499538
+            }
+          ]
+        },
+        "daily_mature2": {
+          "overall": {
+            "pr_auc": 0.8895463177963411,
+            "recall_at_0.5pct_alerts": 0.8414322250639387,
+            "value_recall_at_0.5pct_alerts": 0.8981678495263796
+          },
+          "recall_before_drift": 0.8703071672354948,
+          "recall_after_drift": 0.7893660531697342,
+          "recall_first_3_days_after_drift": 0.7515923566878981,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 38,
+              "recall": 0.8947368421052632,
+              "value_recall": 0.7982347576785865
+            },
+            {
+              "day": 43,
+              "frauds": 51,
+              "recall": 0.8235294117647058,
+              "value_recall": 0.9724472566743416
+            },
+            {
+              "day": 44,
+              "frauds": 36,
+              "recall": 0.8611111111111112,
+              "value_recall": 0.8913338815750202
+            },
+            {
+              "day": 45,
+              "frauds": 19,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 46,
+              "frauds": 43,
+              "recall": 0.7441860465116279,
+              "value_recall": 0.8947999148387625
+            },
+            {
+              "day": 47,
+              "frauds": 41,
+              "recall": 0.9024390243902439,
+              "value_recall": 0.9720387466415231
+            },
+            {
+              "day": 48,
+              "frauds": 28,
+              "recall": 0.9285714285714286,
+              "value_recall": 0.9249859586583944
+            },
+            {
+              "day": 49,
+              "frauds": 37,
+              "recall": 0.918918918918919,
+              "value_recall": 0.9767127083873254
+            },
+            {
+              "day": 50,
+              "frauds": 58,
+              "recall": 0.7068965517241379,
+              "value_recall": 0.8288074323356954
+            },
+            {
+              "day": 51,
+              "frauds": 43,
+              "recall": 0.7674418604651163,
+              "value_recall": 0.8452344241208346
+            },
+            {
+              "day": 52,
+              "frauds": 56,
+              "recall": 0.7857142857142857,
+              "value_recall": 0.8320621729895257
+            },
+            {
+              "day": 53,
+              "frauds": 55,
+              "recall": 0.8,
+              "value_recall": 0.8263558920004972
+            },
+            {
+              "day": 54,
+              "frauds": 54,
+              "recall": 0.7592592592592593,
+              "value_recall": 0.7840132145555609
+            },
+            {
+              "day": 55,
+              "frauds": 56,
+              "recall": 0.8214285714285714,
+              "value_recall": 0.9692571685862303
+            },
+            {
+              "day": 56,
+              "frauds": 46,
+              "recall": 0.8695652173913043,
+              "value_recall": 0.8731719557017801
+            },
+            {
+              "day": 57,
+              "frauds": 65,
+              "recall": 0.7384615384615385,
+              "value_recall": 0.7418814105609781
+            },
+            {
+              "day": 58,
+              "frauds": 32,
+              "recall": 0.84375,
+              "value_recall": 0.8997112599345028
+            },
+            {
+              "day": 59,
+              "frauds": 24,
+              "recall": 0.9166666666666666,
+              "value_recall": 0.9316775500499538
+            }
+          ]
+        },
+        "daily_window21": {
+          "overall": {
+            "pr_auc": 0.8170926852700039,
+            "recall_at_0.5pct_alerts": 0.7519181585677749,
+            "value_recall_at_0.5pct_alerts": 0.8248493926842029
+          },
+          "recall_before_drift": 0.8191126279863481,
+          "recall_after_drift": 0.7137014314928425,
+          "recall_first_3_days_after_drift": 0.7197452229299363,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 38,
+              "recall": 0.868421052631579,
+              "value_recall": 0.93583475995076
+            },
+            {
+              "day": 43,
+              "frauds": 51,
+              "recall": 0.7647058823529411,
+              "value_recall": 0.86259572139681
+            },
+            {
+              "day": 44,
+              "frauds": 36,
+              "recall": 0.8888888888888888,
+              "value_recall": 0.9137822298064974
+            },
+            {
+              "day": 45,
+              "frauds": 19,
+              "recall": 0.9473684210526315,
+              "value_recall": 0.9825748905033631
+            },
+            {
+              "day": 46,
+              "frauds": 43,
+              "recall": 0.6511627906976745,
+              "value_recall": 0.7932979272571375
+            },
+            {
+              "day": 47,
+              "frauds": 41,
+              "recall": 0.8536585365853658,
+              "value_recall": 0.8789399205568794
+            },
+            {
+              "day": 48,
+              "frauds": 28,
+              "recall": 0.8571428571428571,
+              "value_recall": 0.8470256704943526
+            },
+            {
+              "day": 49,
+              "frauds": 37,
+              "recall": 0.8378378378378378,
+              "value_recall": 0.8401899830390617
+            },
+            {
+              "day": 50,
+              "frauds": 58,
+              "recall": 0.7586206896551724,
+              "value_recall": 0.8432066102664647
+            },
+            {
+              "day": 51,
+              "frauds": 43,
+              "recall": 0.6046511627906976,
+              "value_recall": 0.7714268830003216
+            },
+            {
+              "day": 52,
+              "frauds": 56,
+              "recall": 0.7678571428571429,
+              "value_recall": 0.7640221518488758
+            },
+            {
+              "day": 53,
+              "frauds": 55,
+              "recall": 0.5272727272727272,
+              "value_recall": 0.7062942207632418
+            },
+            {
+              "day": 54,
+              "frauds": 54,
+              "recall": 0.7037037037037037,
+              "value_recall": 0.7928716824913746
+            },
+            {
+              "day": 55,
+              "frauds": 56,
+              "recall": 0.625,
+              "value_recall": 0.902503867777422
+            },
+            {
+              "day": 56,
+              "frauds": 46,
+              "recall": 0.8913043478260869,
+              "value_recall": 0.8769297166222708
+            },
+            {
+              "day": 57,
+              "frauds": 65,
+              "recall": 0.7384615384615385,
+              "value_recall": 0.7562168745260863
+            },
+            {
+              "day": 58,
+              "frauds": 32,
+              "recall": 0.78125,
+              "value_recall": 0.8807720461566482
+            },
+            {
+              "day": 59,
+              "frauds": 24,
+              "recall": 0.8333333333333334,
+              "value_recall": 0.9375052535640177
+            }
+          ]
+        }
+      },
+      "static_without_marks": {
+        "overall": {
+          "pr_auc": 0.8527371447743693,
+          "recall_at_0.5pct_alerts": 0.7979539641943734,
+          "value_recall_at_0.5pct_alerts": 0.8475291296053843
+        },
+        "recall_before_drift": 0.8532423208191127,
+        "recall_after_drift": 0.7566462167689162,
+        "daily": [
+          {
+            "day": 42,
+            "frauds": 38,
+            "recall": 0.8947368421052632,
+            "value_recall": 0.7982347576785865
+          },
+          {
+            "day": 43,
+            "frauds": 51,
+            "recall": 0.8627450980392157,
+            "value_recall": 0.97477363031232
+          },
+          {
+            "day": 44,
+            "frauds": 36,
+            "recall": 0.7222222222222222,
+            "value_recall": 0.723209349078398
+          },
+          {
+            "day": 45,
+            "frauds": 19,
+            "recall": 0.9473684210526315,
+            "value_recall": 0.9825748905033631
+          },
+          {
+            "day": 46,
+            "frauds": 43,
+            "recall": 0.7441860465116279,
+            "value_recall": 0.8497793682319421
+          },
+          {
+            "day": 47,
+            "frauds": 41,
+            "recall": 0.8536585365853658,
+            "value_recall": 0.9706124536377003
+          },
+          {
+            "day": 48,
+            "frauds": 28,
+            "recall": 0.9285714285714286,
+            "value_recall": 0.9249859586583944
+          },
+          {
+            "day": 49,
+            "frauds": 37,
+            "recall": 0.9459459459459459,
+            "value_recall": 0.989294850905396
+          },
+          {
+            "day": 50,
+            "frauds": 58,
+            "recall": 0.7586206896551724,
+            "value_recall": 0.8293687690410111
+          },
+          {
+            "day": 51,
+            "frauds": 43,
+            "recall": 0.6744186046511628,
+            "value_recall": 0.7545635130140965
+          },
+          {
+            "day": 52,
+            "frauds": 56,
+            "recall": 0.7321428571428571,
+            "value_recall": 0.7368175301247097
+          },
+          {
+            "day": 53,
+            "frauds": 55,
+            "recall": 0.7272727272727273,
+            "value_recall": 0.8429587353210534
+          },
+          {
+            "day": 54,
+            "frauds": 54,
+            "recall": 0.7037037037037037,
+            "value_recall": 0.7302884640787062
+          },
+          {
+            "day": 55,
+            "frauds": 56,
+            "recall": 0.7857142857142857,
+            "value_recall": 0.7645448500750868
+          },
+          {
+            "day": 56,
+            "frauds": 46,
+            "recall": 0.8260869565217391,
+            "value_recall": 0.829505649689162
+          },
+          {
+            "day": 57,
+            "frauds": 65,
+            "recall": 0.7538461538461538,
+            "value_recall": 0.7801746038518151
+          },
+          {
+            "day": 58,
+            "frauds": 32,
+            "recall": 0.84375,
+            "value_recall": 0.8853852361678737
+          },
+          {
+            "day": 59,
+            "frauds": 24,
+            "recall": 0.8333333333333334,
+            "value_recall": 0.9375052535640177
+          }
+        ]
+      },
+      "share_of_frauds_to_marked_payee_by_day": {
+        "42": 0.579,
+        "43": 0.078,
+        "44": 0.222,
+        "45": 0.316,
+        "46": 0.233,
+        "47": 0.244,
+        "48": 0.5,
+        "49": 0.189,
+        "50": 0.052,
+        "51": 0.279,
+        "52": 0.232,
+        "53": 0.309,
+        "54": 0.13,
+        "55": 0.125,
+        "56": 0.152,
+        "57": 0.615,
+        "58": 0.344,
+        "59": 0.125
+      }
+    },
+    "seed8": {
+      "rounds": 276,
+      "schedules": {
+        "static": {
+          "overall": {
+            "pr_auc": 0.8501368687292721,
+            "recall_at_0.5pct_alerts": 0.7858002406738869,
+            "value_recall_at_0.5pct_alerts": 0.8143084147514665
+          },
+          "recall_before_drift": 0.8959731543624161,
+          "recall_after_drift": 0.7166979362101313,
+          "recall_first_3_days_after_drift": 0.695906432748538,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 21,
+              "recall": 0.9523809523809523,
+              "value_recall": 0.9495532491653382
+            },
+            {
+              "day": 43,
+              "frauds": 27,
+              "recall": 0.9629629629629629,
+              "value_recall": 0.9010866935015044
+            },
+            {
+              "day": 44,
+              "frauds": 31,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 45,
+              "frauds": 34,
+              "recall": 0.8823529411764706,
+              "value_recall": 0.9049492095810232
+            },
+            {
+              "day": 46,
+              "frauds": 49,
+              "recall": 0.8367346938775511,
+              "value_recall": 0.9230827809671004
+            },
+            {
+              "day": 47,
+              "frauds": 37,
+              "recall": 0.9459459459459459,
+              "value_recall": 0.9205214787695399
+            },
+            {
+              "day": 48,
+              "frauds": 53,
+              "recall": 0.8867924528301887,
+              "value_recall": 0.8509529033430221
+            },
+            {
+              "day": 49,
+              "frauds": 46,
+              "recall": 0.8043478260869565,
+              "value_recall": 0.6408423193107592
+            },
+            {
+              "day": 50,
+              "frauds": 52,
+              "recall": 0.7115384615384616,
+              "value_recall": 0.6991973914114347
+            },
+            {
+              "day": 51,
+              "frauds": 67,
+              "recall": 0.6567164179104478,
+              "value_recall": 0.5939991191042456
+            },
+            {
+              "day": 52,
+              "frauds": 52,
+              "recall": 0.7307692307692307,
+              "value_recall": 0.8391402917879969
+            },
+            {
+              "day": 53,
+              "frauds": 43,
+              "recall": 0.6976744186046512,
+              "value_recall": 0.7810744574402652
+            },
+            {
+              "day": 54,
+              "frauds": 58,
+              "recall": 0.6551724137931034,
+              "value_recall": 0.8982650566561701
+            },
+            {
+              "day": 55,
+              "frauds": 62,
+              "recall": 0.6774193548387096,
+              "value_recall": 0.7566393612561338
+            },
+            {
+              "day": 56,
+              "frauds": 51,
+              "recall": 0.8235294117647058,
+              "value_recall": 0.9015533053035576
+            },
+            {
+              "day": 57,
+              "frauds": 47,
+              "recall": 0.7872340425531915,
+              "value_recall": 0.6958768222970794
+            },
+            {
+              "day": 58,
+              "frauds": 59,
+              "recall": 0.6949152542372882,
+              "value_recall": 0.623533304203004
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.7857142857142857,
+              "value_recall": 0.9202239365548673
+            }
+          ]
+        },
+        "weekly": {
+          "overall": {
+            "pr_auc": 0.8310050592597511,
+            "recall_at_0.5pct_alerts": 0.766546329723225,
+            "value_recall_at_0.5pct_alerts": 0.838175701209924
+          },
+          "recall_before_drift": 0.9060402684563759,
+          "recall_after_drift": 0.6866791744840526,
+          "recall_first_3_days_after_drift": 0.7076023391812866,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 21,
+              "recall": 0.9523809523809523,
+              "value_recall": 0.9495532491653382
+            },
+            {
+              "day": 43,
+              "frauds": 27,
+              "recall": 0.9629629629629629,
+              "value_recall": 0.9010866935015044
+            },
+            {
+              "day": 44,
+              "frauds": 31,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 45,
+              "frauds": 34,
+              "recall": 0.8823529411764706,
+              "value_recall": 0.9049492095810232
+            },
+            {
+              "day": 46,
+              "frauds": 49,
+              "recall": 0.8367346938775511,
+              "value_recall": 0.9230827809671004
+            },
+            {
+              "day": 47,
+              "frauds": 37,
+              "recall": 0.9459459459459459,
+              "value_recall": 0.9205214787695399
+            },
+            {
+              "day": 48,
+              "frauds": 53,
+              "recall": 0.8867924528301887,
+              "value_recall": 0.8509529033430221
+            },
+            {
+              "day": 49,
+              "frauds": 46,
+              "recall": 0.8695652173913043,
+              "value_recall": 0.9341785012666457
+            },
+            {
+              "day": 50,
+              "frauds": 52,
+              "recall": 0.6730769230769231,
+              "value_recall": 0.7200964057184203
+            },
+            {
+              "day": 51,
+              "frauds": 67,
+              "recall": 0.7313432835820896,
+              "value_recall": 0.872276557248964
+            },
+            {
+              "day": 52,
+              "frauds": 52,
+              "recall": 0.7115384615384616,
+              "value_recall": 0.8860318031136978
+            },
+            {
+              "day": 53,
+              "frauds": 43,
+              "recall": 0.6046511627906976,
+              "value_recall": 0.7282318227591541
+            },
+            {
+              "day": 54,
+              "frauds": 58,
+              "recall": 0.5689655172413793,
+              "value_recall": 0.7624187845577843
+            },
+            {
+              "day": 55,
+              "frauds": 62,
+              "recall": 0.6129032258064516,
+              "value_recall": 0.7237972230698033
+            },
+            {
+              "day": 56,
+              "frauds": 51,
+              "recall": 0.803921568627451,
+              "value_recall": 0.8160254272070017
+            },
+            {
+              "day": 57,
+              "frauds": 47,
+              "recall": 0.7446808510638298,
+              "value_recall": 0.671124358644648
+            },
+            {
+              "day": 58,
+              "frauds": 59,
+              "recall": 0.6779661016949152,
+              "value_recall": 0.6360813498018746
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.7619047619047619,
+              "value_recall": 0.8833672671574841
+            }
+          ]
+        },
+        "every_3_days": {
+          "overall": {
+            "pr_auc": 0.8406460278725171,
+            "recall_at_0.5pct_alerts": 0.766546329723225,
+            "value_recall_at_0.5pct_alerts": 0.8349168040841181
+          },
+          "recall_before_drift": 0.8926174496644296,
+          "recall_after_drift": 0.6941838649155723,
+          "recall_first_3_days_after_drift": 0.6842105263157895,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 21,
+              "recall": 0.9523809523809523,
+              "value_recall": 0.9495532491653382
+            },
+            {
+              "day": 43,
+              "frauds": 27,
+              "recall": 0.9629629629629629,
+              "value_recall": 0.9010866935015044
+            },
+            {
+              "day": 44,
+              "frauds": 31,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 45,
+              "frauds": 34,
+              "recall": 0.8823529411764706,
+              "value_recall": 0.9049492095810232
+            },
+            {
+              "day": 46,
+              "frauds": 49,
+              "recall": 0.8571428571428571,
+              "value_recall": 0.82904246879149
+            },
+            {
+              "day": 47,
+              "frauds": 37,
+              "recall": 0.972972972972973,
+              "value_recall": 0.9905090199860254
+            },
+            {
+              "day": 48,
+              "frauds": 53,
+              "recall": 0.8301886792452831,
+              "value_recall": 0.8655272071830911
+            },
+            {
+              "day": 49,
+              "frauds": 46,
+              "recall": 0.8043478260869565,
+              "value_recall": 0.8904433186984746
+            },
+            {
+              "day": 50,
+              "frauds": 52,
+              "recall": 0.6346153846153846,
+              "value_recall": 0.6432467700517411
+            },
+            {
+              "day": 51,
+              "frauds": 67,
+              "recall": 0.7014925373134329,
+              "value_recall": 0.8771904632432692
+            },
+            {
+              "day": 52,
+              "frauds": 52,
+              "recall": 0.7115384615384616,
+              "value_recall": 0.8722953857689291
+            },
+            {
+              "day": 53,
+              "frauds": 43,
+              "recall": 0.5348837209302325,
+              "value_recall": 0.7125871139013511
+            },
+            {
+              "day": 54,
+              "frauds": 58,
+              "recall": 0.603448275862069,
+              "value_recall": 0.645969601547197
+            },
+            {
+              "day": 55,
+              "frauds": 62,
+              "recall": 0.7419354838709677,
+              "value_recall": 0.8399057512519721
+            },
+            {
+              "day": 56,
+              "frauds": 51,
+              "recall": 0.7450980392156863,
+              "value_recall": 0.7568625136293984
+            },
+            {
+              "day": 57,
+              "frauds": 47,
+              "recall": 0.7872340425531915,
+              "value_recall": 0.7772193951760804
+            },
+            {
+              "day": 58,
+              "frauds": 59,
+              "recall": 0.711864406779661,
+              "value_recall": 0.6403234623264471
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.7619047619047619,
+              "value_recall": 0.8762044728605013
+            }
+          ]
+        },
+        "daily": {
+          "overall": {
+            "pr_auc": 0.8505664703209747,
+            "recall_at_0.5pct_alerts": 0.7737665463297232,
+            "value_recall_at_0.5pct_alerts": 0.8134823584112946
+          },
+          "recall_before_drift": 0.8926174496644296,
+          "recall_after_drift": 0.7073170731707317,
+          "recall_first_3_days_after_drift": 0.6783625730994152,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 21,
+              "recall": 0.9523809523809523,
+              "value_recall": 0.9495532491653382
+            },
+            {
+              "day": 43,
+              "frauds": 27,
+              "recall": 0.9259259259259259,
+              "value_recall": 0.9009943686441759
+            },
+            {
+              "day": 44,
+              "frauds": 31,
+              "recall": 0.967741935483871,
+              "value_recall": 0.9538818184346712
+            },
+            {
+              "day": 45,
+              "frauds": 34,
+              "recall": 0.8823529411764706,
+              "value_recall": 0.9049492095810232
+            },
+            {
+              "day": 46,
+              "frauds": 49,
+              "recall": 0.8163265306122449,
+              "value_recall": 0.8065389675417347
+            },
+            {
+              "day": 47,
+              "frauds": 37,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 48,
+              "frauds": 53,
+              "recall": 0.8301886792452831,
+              "value_recall": 0.8655272071830911
+            },
+            {
+              "day": 49,
+              "frauds": 46,
+              "recall": 0.8695652173913043,
+              "value_recall": 0.9341785012666457
+            },
+            {
+              "day": 50,
+              "frauds": 52,
+              "recall": 0.6346153846153846,
+              "value_recall": 0.6130065967151551
+            },
+            {
+              "day": 51,
+              "frauds": 67,
+              "recall": 0.7014925373134329,
+              "value_recall": 0.8771904632432692
+            },
+            {
+              "day": 52,
+              "frauds": 52,
+              "recall": 0.6923076923076923,
+              "value_recall": 0.9196138911649837
+            },
+            {
+              "day": 53,
+              "frauds": 43,
+              "recall": 0.627906976744186,
+              "value_recall": 0.6915817956841577
+            },
+            {
+              "day": 54,
+              "frauds": 58,
+              "recall": 0.603448275862069,
+              "value_recall": 0.645969601547197
+            },
+            {
+              "day": 55,
+              "frauds": 62,
+              "recall": 0.7580645161290323,
+              "value_recall": 0.8422983918826471
+            },
+            {
+              "day": 56,
+              "frauds": 51,
+              "recall": 0.803921568627451,
+              "value_recall": 0.8160254272070017
+            },
+            {
+              "day": 57,
+              "frauds": 47,
+              "recall": 0.7872340425531915,
+              "value_recall": 0.7772193951760804
+            },
+            {
+              "day": 58,
+              "frauds": 59,
+              "recall": 0.7288135593220338,
+              "value_recall": 0.6704420424442594
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.7380952380952381,
+              "value_recall": 0.8621814200971849
+            }
+          ]
+        },
+        "daily_mature2": {
+          "overall": {
+            "pr_auc": 0.868295229642623,
+            "recall_at_0.5pct_alerts": 0.7942238267148014,
+            "value_recall_at_0.5pct_alerts": 0.846999514258399
+          },
+          "recall_before_drift": 0.9093959731543624,
+          "recall_after_drift": 0.7373358348968105,
+          "recall_first_3_days_after_drift": 0.7368421052631579,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 21,
+              "recall": 0.9523809523809523,
+              "value_recall": 0.9495532491653382
+            },
+            {
+              "day": 43,
+              "frauds": 27,
+              "recall": 0.9259259259259259,
+              "value_recall": 0.8700404456550794
+            },
+            {
+              "day": 44,
+              "frauds": 31,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 45,
+              "frauds": 34,
+              "recall": 0.9117647058823529,
+              "value_recall": 0.9134342611108349
+            },
+            {
+              "day": 46,
+              "frauds": 49,
+              "recall": 0.8367346938775511,
+              "value_recall": 0.8269295470107931
+            },
+            {
+              "day": 47,
+              "frauds": 37,
+              "recall": 0.972972972972973,
+              "value_recall": 0.9905090199860254
+            },
+            {
+              "day": 48,
+              "frauds": 53,
+              "recall": 0.9056603773584906,
+              "value_recall": 0.9085297410871589
+            },
+            {
+              "day": 49,
+              "frauds": 46,
+              "recall": 0.8478260869565217,
+              "value_recall": 0.9188782786968496
+            },
+            {
+              "day": 50,
+              "frauds": 52,
+              "recall": 0.7115384615384616,
+              "value_recall": 0.7598415038750528
+            },
+            {
+              "day": 51,
+              "frauds": 67,
+              "recall": 0.7313432835820896,
+              "value_recall": 0.863270592548674
+            },
+            {
+              "day": 52,
+              "frauds": 52,
+              "recall": 0.7692307692307693,
+              "value_recall": 0.8842942610629275
+            },
+            {
+              "day": 53,
+              "frauds": 43,
+              "recall": 0.6744186046511628,
+              "value_recall": 0.7618048184695468
+            },
+            {
+              "day": 54,
+              "frauds": 58,
+              "recall": 0.6551724137931034,
+              "value_recall": 0.6631551907961617
+            },
+            {
+              "day": 55,
+              "frauds": 62,
+              "recall": 0.7419354838709677,
+              "value_recall": 0.7740426763139784
+            },
+            {
+              "day": 56,
+              "frauds": 51,
+              "recall": 0.8235294117647058,
+              "value_recall": 0.8166822463902398
+            },
+            {
+              "day": 57,
+              "frauds": 47,
+              "recall": 0.7872340425531915,
+              "value_recall": 0.7659866297347169
+            },
+            {
+              "day": 58,
+              "frauds": 59,
+              "recall": 0.711864406779661,
+              "value_recall": 0.6733346003896498
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.7857142857142857,
+              "value_recall": 0.9044637210506231
+            }
+          ]
+        },
+        "daily_window21": {
+          "overall": {
+            "pr_auc": 0.8056822535795779,
+            "recall_at_0.5pct_alerts": 0.7557160048134778,
+            "value_recall_at_0.5pct_alerts": 0.8135588075238573
+          },
+          "recall_before_drift": 0.8691275167785235,
+          "recall_after_drift": 0.6660412757973734,
+          "recall_first_3_days_after_drift": 0.6549707602339181,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 21,
+              "recall": 0.9047619047619048,
+              "value_recall": 0.9060624830811802
+            },
+            {
+              "day": 43,
+              "frauds": 27,
+              "recall": 0.8148148148148148,
+              "value_recall": 0.8493718801508234
+            },
+            {
+              "day": 44,
+              "frauds": 31,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 45,
+              "frauds": 34,
+              "recall": 0.8529411764705882,
+              "value_recall": 0.9036312528275497
+            },
+            {
+              "day": 46,
+              "frauds": 49,
+              "recall": 0.7551020408163265,
+              "value_recall": 0.7594829198727212
+            },
+            {
+              "day": 47,
+              "frauds": 37,
+              "recall": 0.9459459459459459,
+              "value_recall": 0.9526559008148016
+            },
+            {
+              "day": 48,
+              "frauds": 53,
+              "recall": 0.8867924528301887,
+              "value_recall": 0.8686072708639193
+            },
+            {
+              "day": 49,
+              "frauds": 46,
+              "recall": 0.8478260869565217,
+              "value_recall": 0.9320199079541862
+            },
+            {
+              "day": 50,
+              "frauds": 52,
+              "recall": 0.5769230769230769,
+              "value_recall": 0.5576076760072182
+            },
+            {
+              "day": 51,
+              "frauds": 67,
+              "recall": 0.6716417910447762,
+              "value_recall": 0.82351782310851
+            },
+            {
+              "day": 52,
+              "frauds": 52,
+              "recall": 0.7115384615384616,
+              "value_recall": 0.9145012254709706
+            },
+            {
+              "day": 53,
+              "frauds": 43,
+              "recall": 0.5116279069767442,
+              "value_recall": 0.6117549476856677
+            },
+            {
+              "day": 54,
+              "frauds": 58,
+              "recall": 0.4827586206896552,
+              "value_recall": 0.722448935062359
+            },
+            {
+              "day": 55,
+              "frauds": 62,
+              "recall": 0.6774193548387096,
+              "value_recall": 0.755150646705751
+            },
+            {
+              "day": 56,
+              "frauds": 51,
+              "recall": 0.7450980392156863,
+              "value_recall": 0.8042591898635252
+            },
+            {
+              "day": 57,
+              "frauds": 47,
+              "recall": 0.7872340425531915,
+              "value_recall": 0.7637465411430074
+            },
+            {
+              "day": 58,
+              "frauds": 59,
+              "recall": 0.7457627118644068,
+              "value_recall": 0.8703540132745755
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.7619047619047619,
+              "value_recall": 0.8904356649383988
+            }
+          ]
+        }
+      },
+      "static_without_marks": {
+        "overall": {
+          "pr_auc": 0.8335150688494263,
+          "recall_at_0.5pct_alerts": 0.776173285198556,
+          "value_recall_at_0.5pct_alerts": 0.8411971325082114
+        },
+        "recall_before_drift": 0.8825503355704698,
+        "recall_after_drift": 0.6941838649155723,
+        "daily": [
+          {
+            "day": 42,
+            "frauds": 21,
+            "recall": 0.9047619047619048,
+            "value_recall": 0.9060624830811802
+          },
+          {
+            "day": 43,
+            "frauds": 27,
+            "recall": 0.9259259259259259,
+            "value_recall": 0.8700404456550794
+          },
+          {
+            "day": 44,
+            "frauds": 31,
+            "recall": 0.9354838709677419,
+            "value_recall": 0.9517849956264159
+          },
+          {
+            "day": 45,
+            "frauds": 34,
+            "recall": 0.9117647058823529,
+            "value_recall": 0.9134342611108349
+          },
+          {
+            "day": 46,
+            "frauds": 49,
+            "recall": 0.7959183673469388,
+            "value_recall": 0.8070705790778924
+          },
+          {
+            "day": 47,
+            "frauds": 37,
+            "recall": 0.918918918918919,
+            "value_recall": 0.9244998440847485
+          },
+          {
+            "day": 48,
+            "frauds": 53,
+            "recall": 0.8867924528301887,
+            "value_recall": 0.8897686744415827
+          },
+          {
+            "day": 49,
+            "frauds": 46,
+            "recall": 0.8478260869565217,
+            "value_recall": 0.9712079344536305
+          },
+          {
+            "day": 50,
+            "frauds": 52,
+            "recall": 0.6923076923076923,
+            "value_recall": 0.7572985778412128
+          },
+          {
+            "day": 51,
+            "frauds": 67,
+            "recall": 0.7164179104477612,
+            "value_recall": 0.8400468308017198
+          },
+          {
+            "day": 52,
+            "frauds": 52,
+            "recall": 0.6923076923076923,
+            "value_recall": 0.8488690389274584
+          },
+          {
+            "day": 53,
+            "frauds": 43,
+            "recall": 0.6046511627906976,
+            "value_recall": 0.7291112602391079
+          },
+          {
+            "day": 54,
+            "frauds": 58,
+            "recall": 0.6551724137931034,
+            "value_recall": 0.7786863702858843
+          },
+          {
+            "day": 55,
+            "frauds": 62,
+            "recall": 0.6612903225806451,
+            "value_recall": 0.8369550655263632
+          },
+          {
+            "day": 56,
+            "frauds": 51,
+            "recall": 0.7843137254901961,
+            "value_recall": 0.8109031069308951
+          },
+          {
+            "day": 57,
+            "frauds": 47,
+            "recall": 0.7659574468085106,
+            "value_recall": 0.7567742536902674
+          },
+          {
+            "day": 58,
+            "frauds": 59,
+            "recall": 0.6949152542372882,
+            "value_recall": 0.6686034812405532
+          },
+          {
+            "day": 59,
+            "frauds": 42,
+            "recall": 0.6666666666666666,
+            "value_recall": 0.841735735118706
+          }
+        ]
+      },
+      "share_of_frauds_to_marked_payee_by_day": {
+        "42": 0.333,
+        "43": 0.296,
+        "44": 0.29,
+        "45": 0.441,
+        "46": 0.204,
+        "47": 0.081,
+        "48": 0.057,
+        "49": 0.065,
+        "50": 0.077,
+        "51": 0.015,
+        "52": 0.096,
+        "53": 0.0,
+        "54": 0.121,
+        "55": 0.145,
+        "56": 0.235,
+        "57": 0.043,
+        "58": 0.186,
+        "59": 0.214
+      }
+    },
+    "seed9": {
+      "rounds": 179,
+      "schedules": {
+        "static": {
+          "overall": {
+            "pr_auc": 0.8890799065433878,
+            "recall_at_0.5pct_alerts": 0.8120481927710843,
+            "value_recall_at_0.5pct_alerts": 0.885479034928981
+          },
+          "recall_before_drift": 0.8475073313782991,
+          "recall_after_drift": 0.754601226993865,
+          "recall_first_3_days_after_drift": 0.8029197080291971,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 15,
+              "recall": 0.9333333333333333,
+              "value_recall": 0.998963755359277
+            },
+            {
+              "day": 43,
+              "frauds": 62,
+              "recall": 0.7258064516129032,
+              "value_recall": 0.8237041053483017
+            },
+            {
+              "day": 44,
+              "frauds": 47,
+              "recall": 0.8297872340425532,
+              "value_recall": 0.8199408116906464
+            },
+            {
+              "day": 45,
+              "frauds": 45,
+              "recall": 0.8666666666666667,
+              "value_recall": 0.9268080913723066
+            },
+            {
+              "day": 46,
+              "frauds": 24,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 47,
+              "frauds": 47,
+              "recall": 0.8936170212765957,
+              "value_recall": 0.9869952002635125
+            },
+            {
+              "day": 48,
+              "frauds": 53,
+              "recall": 0.8301886792452831,
+              "value_recall": 0.8997652241885469
+            },
+            {
+              "day": 49,
+              "frauds": 48,
+              "recall": 0.875,
+              "value_recall": 0.9812482239789581
+            },
+            {
+              "day": 50,
+              "frauds": 53,
+              "recall": 0.7735849056603774,
+              "value_recall": 0.9184290847547352
+            },
+            {
+              "day": 51,
+              "frauds": 36,
+              "recall": 0.9444444444444444,
+              "value_recall": 0.881236583671111
+            },
+            {
+              "day": 52,
+              "frauds": 48,
+              "recall": 0.7291666666666666,
+              "value_recall": 0.8094928118942607
+            },
+            {
+              "day": 53,
+              "frauds": 45,
+              "recall": 0.7777777777777778,
+              "value_recall": 0.900161594414404
+            },
+            {
+              "day": 54,
+              "frauds": 69,
+              "recall": 0.6086956521739131,
+              "value_recall": 0.5003480868377217
+            },
+            {
+              "day": 55,
+              "frauds": 34,
+              "recall": 0.7352941176470589,
+              "value_recall": 0.7360967072326917
+            },
+            {
+              "day": 56,
+              "frauds": 48,
+              "recall": 0.75,
+              "value_recall": 0.8468399161551038
+            },
+            {
+              "day": 57,
+              "frauds": 51,
+              "recall": 0.7843137254901961,
+              "value_recall": 0.9602036671148164
+            },
+            {
+              "day": 58,
+              "frauds": 63,
+              "recall": 0.6825396825396826,
+              "value_recall": 0.81828813284427
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.9047619047619048,
+              "value_recall": 0.9224764909438287
+            }
+          ]
+        },
+        "weekly": {
+          "overall": {
+            "pr_auc": 0.8794807474636656,
+            "recall_at_0.5pct_alerts": 0.8156626506024096,
+            "value_recall_at_0.5pct_alerts": 0.862580314968562
+          },
+          "recall_before_drift": 0.8475073313782991,
+          "recall_after_drift": 0.7709611451942741,
+          "recall_first_3_days_after_drift": 0.7591240875912408,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 15,
+              "recall": 0.9333333333333333,
+              "value_recall": 0.998963755359277
+            },
+            {
+              "day": 43,
+              "frauds": 62,
+              "recall": 0.7258064516129032,
+              "value_recall": 0.8237041053483017
+            },
+            {
+              "day": 44,
+              "frauds": 47,
+              "recall": 0.8297872340425532,
+              "value_recall": 0.8199408116906464
+            },
+            {
+              "day": 45,
+              "frauds": 45,
+              "recall": 0.8666666666666667,
+              "value_recall": 0.9268080913723066
+            },
+            {
+              "day": 46,
+              "frauds": 24,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 47,
+              "frauds": 47,
+              "recall": 0.8936170212765957,
+              "value_recall": 0.9869952002635125
+            },
+            {
+              "day": 48,
+              "frauds": 53,
+              "recall": 0.8301886792452831,
+              "value_recall": 0.8997652241885469
+            },
+            {
+              "day": 49,
+              "frauds": 48,
+              "recall": 0.875,
+              "value_recall": 0.974779868322873
+            },
+            {
+              "day": 50,
+              "frauds": 53,
+              "recall": 0.6981132075471698,
+              "value_recall": 0.7859984552514018
+            },
+            {
+              "day": 51,
+              "frauds": 36,
+              "recall": 0.9166666666666666,
+              "value_recall": 0.8125427626429985
+            },
+            {
+              "day": 52,
+              "frauds": 48,
+              "recall": 0.7083333333333334,
+              "value_recall": 0.7222009579458941
+            },
+            {
+              "day": 53,
+              "frauds": 45,
+              "recall": 0.7777777777777778,
+              "value_recall": 0.9002960035874811
+            },
+            {
+              "day": 54,
+              "frauds": 69,
+              "recall": 0.6086956521739131,
+              "value_recall": 0.4614390621417015
+            },
+            {
+              "day": 55,
+              "frauds": 34,
+              "recall": 0.7647058823529411,
+              "value_recall": 0.5995824005861045
+            },
+            {
+              "day": 56,
+              "frauds": 48,
+              "recall": 0.8541666666666666,
+              "value_recall": 0.9036907331318175
+            },
+            {
+              "day": 57,
+              "frauds": 51,
+              "recall": 0.8431372549019608,
+              "value_recall": 0.9212650653171026
+            },
+            {
+              "day": 58,
+              "frauds": 63,
+              "recall": 0.746031746031746,
+              "value_recall": 0.8531151427607524
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.9285714285714286,
+              "value_recall": 0.9409760320920452
+            }
+          ]
+        },
+        "every_3_days": {
+          "overall": {
+            "pr_auc": 0.9047319495908754,
+            "recall_at_0.5pct_alerts": 0.8301204819277108,
+            "value_recall_at_0.5pct_alerts": 0.849652342444997
+          },
+          "recall_before_drift": 0.8504398826979472,
+          "recall_after_drift": 0.7893660531697342,
+          "recall_first_3_days_after_drift": 0.8102189781021898,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 15,
+              "recall": 0.9333333333333333,
+              "value_recall": 0.998963755359277
+            },
+            {
+              "day": 43,
+              "frauds": 62,
+              "recall": 0.7258064516129032,
+              "value_recall": 0.8237041053483017
+            },
+            {
+              "day": 44,
+              "frauds": 47,
+              "recall": 0.8297872340425532,
+              "value_recall": 0.8199408116906464
+            },
+            {
+              "day": 45,
+              "frauds": 45,
+              "recall": 0.8222222222222222,
+              "value_recall": 0.9147029188375668
+            },
+            {
+              "day": 46,
+              "frauds": 24,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 47,
+              "frauds": 47,
+              "recall": 0.851063829787234,
+              "value_recall": 0.9708703046517306
+            },
+            {
+              "day": 48,
+              "frauds": 53,
+              "recall": 0.8867924528301887,
+              "value_recall": 0.9344724859818655
+            },
+            {
+              "day": 49,
+              "frauds": 48,
+              "recall": 0.9166666666666666,
+              "value_recall": 0.979741335390617
+            },
+            {
+              "day": 50,
+              "frauds": 53,
+              "recall": 0.7924528301886793,
+              "value_recall": 0.8092856987915716
+            },
+            {
+              "day": 51,
+              "frauds": 36,
+              "recall": 0.9166666666666666,
+              "value_recall": 0.8125427626429985
+            },
+            {
+              "day": 52,
+              "frauds": 48,
+              "recall": 0.75,
+              "value_recall": 0.6917245923111497
+            },
+            {
+              "day": 53,
+              "frauds": 45,
+              "recall": 0.8222222222222222,
+              "value_recall": 0.9146844600543826
+            },
+            {
+              "day": 54,
+              "frauds": 69,
+              "recall": 0.6376811594202898,
+              "value_recall": 0.4969138096420609
+            },
+            {
+              "day": 55,
+              "frauds": 34,
+              "recall": 0.7941176470588235,
+              "value_recall": 0.6266685660792055
+            },
+            {
+              "day": 56,
+              "frauds": 48,
+              "recall": 0.7916666666666666,
+              "value_recall": 0.8813534381302182
+            },
+            {
+              "day": 57,
+              "frauds": 51,
+              "recall": 0.8627450980392157,
+              "value_recall": 0.9748347735753425
+            },
+            {
+              "day": 58,
+              "frauds": 63,
+              "recall": 0.746031746031746,
+              "value_recall": 0.849977898629121
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.9047619047619048,
+              "value_recall": 0.8879795974542244
+            }
+          ]
+        },
+        "daily": {
+          "overall": {
+            "pr_auc": 0.8976964092162051,
+            "recall_at_0.5pct_alerts": 0.8301204819277108,
+            "value_recall_at_0.5pct_alerts": 0.872904409691437
+          },
+          "recall_before_drift": 0.844574780058651,
+          "recall_after_drift": 0.787321063394683,
+          "recall_first_3_days_after_drift": 0.8102189781021898,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 15,
+              "recall": 0.9333333333333333,
+              "value_recall": 0.998963755359277
+            },
+            {
+              "day": 43,
+              "frauds": 62,
+              "recall": 0.7419354838709677,
+              "value_recall": 0.884906871641689
+            },
+            {
+              "day": 44,
+              "frauds": 47,
+              "recall": 0.7659574468085106,
+              "value_recall": 0.7925275714763622
+            },
+            {
+              "day": 45,
+              "frauds": 45,
+              "recall": 0.8222222222222222,
+              "value_recall": 0.9147029188375668
+            },
+            {
+              "day": 46,
+              "frauds": 24,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 47,
+              "frauds": 47,
+              "recall": 0.8936170212765957,
+              "value_recall": 0.9736105641348326
+            },
+            {
+              "day": 48,
+              "frauds": 53,
+              "recall": 0.8867924528301887,
+              "value_recall": 0.9344724859818655
+            },
+            {
+              "day": 49,
+              "frauds": 48,
+              "recall": 0.875,
+              "value_recall": 0.974779868322873
+            },
+            {
+              "day": 50,
+              "frauds": 53,
+              "recall": 0.7735849056603774,
+              "value_recall": 0.9134528884580859
+            },
+            {
+              "day": 51,
+              "frauds": 36,
+              "recall": 0.9166666666666666,
+              "value_recall": 0.8125427626429985
+            },
+            {
+              "day": 52,
+              "frauds": 48,
+              "recall": 0.7708333333333334,
+              "value_recall": 0.7014572418321768
+            },
+            {
+              "day": 53,
+              "frauds": 45,
+              "recall": 0.7777777777777778,
+              "value_recall": 0.9002960035874811
+            },
+            {
+              "day": 54,
+              "frauds": 69,
+              "recall": 0.6376811594202898,
+              "value_recall": 0.4969138096420609
+            },
+            {
+              "day": 55,
+              "frauds": 34,
+              "recall": 0.7647058823529411,
+              "value_recall": 0.5466498432984656
+            },
+            {
+              "day": 56,
+              "frauds": 48,
+              "recall": 0.8541666666666666,
+              "value_recall": 0.9036907331318175
+            },
+            {
+              "day": 57,
+              "frauds": 51,
+              "recall": 0.8627450980392157,
+              "value_recall": 0.9748347735753425
+            },
+            {
+              "day": 58,
+              "frauds": 63,
+              "recall": 0.7301587301587301,
+              "value_recall": 0.837320920441374
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.9047619047619048,
+              "value_recall": 0.8852070186747539
+            }
+          ]
+        },
+        "daily_mature2": {
+          "overall": {
+            "pr_auc": 0.903226059278199,
+            "recall_at_0.5pct_alerts": 0.8409638554216867,
+            "value_recall_at_0.5pct_alerts": 0.8768444684994853
+          },
+          "recall_before_drift": 0.8680351906158358,
+          "recall_after_drift": 0.7914110429447853,
+          "recall_first_3_days_after_drift": 0.8321167883211679,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 15,
+              "recall": 0.9333333333333333,
+              "value_recall": 0.998963755359277
+            },
+            {
+              "day": 43,
+              "frauds": 62,
+              "recall": 0.7419354838709677,
+              "value_recall": 0.8405358315569832
+            },
+            {
+              "day": 44,
+              "frauds": 47,
+              "recall": 0.8297872340425532,
+              "value_recall": 0.8199408116906464
+            },
+            {
+              "day": 45,
+              "frauds": 45,
+              "recall": 0.8444444444444444,
+              "value_recall": 0.92010885854766
+            },
+            {
+              "day": 46,
+              "frauds": 24,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 47,
+              "frauds": 47,
+              "recall": 0.9361702127659575,
+              "value_recall": 0.9769076131659433
+            },
+            {
+              "day": 48,
+              "frauds": 53,
+              "recall": 0.8679245283018868,
+              "value_recall": 0.9336550380613181
+            },
+            {
+              "day": 49,
+              "frauds": 48,
+              "recall": 0.9375,
+              "value_recall": 0.9866512834501102
+            },
+            {
+              "day": 50,
+              "frauds": 53,
+              "recall": 0.8301886792452831,
+              "value_recall": 0.8106798234336267
+            },
+            {
+              "day": 51,
+              "frauds": 36,
+              "recall": 0.9166666666666666,
+              "value_recall": 0.8125427626429985
+            },
+            {
+              "day": 52,
+              "frauds": 48,
+              "recall": 0.7708333333333334,
+              "value_recall": 0.7192236178610556
+            },
+            {
+              "day": 53,
+              "frauds": 45,
+              "recall": 0.8222222222222222,
+              "value_recall": 0.9146844600543826
+            },
+            {
+              "day": 54,
+              "frauds": 69,
+              "recall": 0.6086956521739131,
+              "value_recall": 0.5406672079061748
+            },
+            {
+              "day": 55,
+              "frauds": 34,
+              "recall": 0.7647058823529411,
+              "value_recall": 0.546893239448085
+            },
+            {
+              "day": 56,
+              "frauds": 48,
+              "recall": 0.7916666666666666,
+              "value_recall": 0.8437482202661697
+            },
+            {
+              "day": 57,
+              "frauds": 51,
+              "recall": 0.8627450980392157,
+              "value_recall": 0.9305369874522244
+            },
+            {
+              "day": 58,
+              "frauds": 63,
+              "recall": 0.746031746031746,
+              "value_recall": 0.845297826642859
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.9285714285714286,
+              "value_recall": 0.9409760320920452
+            }
+          ]
+        },
+        "daily_window21": {
+          "overall": {
+            "pr_auc": 0.8578013687189654,
+            "recall_at_0.5pct_alerts": 0.7879518072289157,
+            "value_recall_at_0.5pct_alerts": 0.800180085066203
+          },
+          "recall_before_drift": 0.8181818181818182,
+          "recall_after_drift": 0.7484662576687117,
+          "recall_first_3_days_after_drift": 0.7518248175182481,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 15,
+              "recall": 0.8666666666666667,
+              "value_recall": 0.9886507833813762
+            },
+            {
+              "day": 43,
+              "frauds": 62,
+              "recall": 0.6935483870967742,
+              "value_recall": 0.8715413570021316
+            },
+            {
+              "day": 44,
+              "frauds": 47,
+              "recall": 0.8297872340425532,
+              "value_recall": 0.8093033822933229
+            },
+            {
+              "day": 45,
+              "frauds": 45,
+              "recall": 0.8444444444444444,
+              "value_recall": 0.9169983865721995
+            },
+            {
+              "day": 46,
+              "frauds": 24,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 47,
+              "frauds": 47,
+              "recall": 0.8297872340425532,
+              "value_recall": 0.8802937045221746
+            },
+            {
+              "day": 48,
+              "frauds": 53,
+              "recall": 0.8490566037735849,
+              "value_recall": 0.9412534833658697
+            },
+            {
+              "day": 49,
+              "frauds": 48,
+              "recall": 0.7916666666666666,
+              "value_recall": 0.5710087229926136
+            },
+            {
+              "day": 50,
+              "frauds": 53,
+              "recall": 0.7924528301886793,
+              "value_recall": 0.8043341190314344
+            },
+            {
+              "day": 51,
+              "frauds": 36,
+              "recall": 0.9166666666666666,
+              "value_recall": 0.8125427626429985
+            },
+            {
+              "day": 52,
+              "frauds": 48,
+              "recall": 0.5833333333333334,
+              "value_recall": 0.6117959817540803
+            },
+            {
+              "day": 53,
+              "frauds": 45,
+              "recall": 0.8444444444444444,
+              "value_recall": 0.9362439341413258
+            },
+            {
+              "day": 54,
+              "frauds": 69,
+              "recall": 0.5797101449275363,
+              "value_recall": 0.4798077147072988
+            },
+            {
+              "day": 55,
+              "frauds": 34,
+              "recall": 0.7352941176470589,
+              "value_recall": 0.5116781309780619
+            },
+            {
+              "day": 56,
+              "frauds": 48,
+              "recall": 0.8125,
+              "value_recall": 0.8818321384296598
+            },
+            {
+              "day": 57,
+              "frauds": 51,
+              "recall": 0.8431372549019608,
+              "value_recall": 0.9670306783495844
+            },
+            {
+              "day": 58,
+              "frauds": 63,
+              "recall": 0.6825396825396826,
+              "value_recall": 0.7504415634929146
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.8333333333333334,
+              "value_recall": 0.8374772399240529
+            }
+          ]
+        }
+      },
+      "static_without_marks": {
+        "overall": {
+          "pr_auc": 0.9024113429077532,
+          "recall_at_0.5pct_alerts": 0.8253012048192772,
+          "value_recall_at_0.5pct_alerts": 0.8923494224301404
+        },
+        "recall_before_drift": 0.8709677419354839,
+        "recall_after_drift": 0.787321063394683,
+        "daily": [
+          {
+            "day": 42,
+            "frauds": 15,
+            "recall": 0.8666666666666667,
+            "value_recall": 0.9886507833813762
+          },
+          {
+            "day": 43,
+            "frauds": 62,
+            "recall": 0.7580645161290323,
+            "value_recall": 0.8875127889447626
+          },
+          {
+            "day": 44,
+            "frauds": 47,
+            "recall": 0.851063829787234,
+            "value_recall": 0.8488044051831979
+          },
+          {
+            "day": 45,
+            "frauds": 45,
+            "recall": 0.8666666666666667,
+            "value_recall": 0.9268080913723066
+          },
+          {
+            "day": 46,
+            "frauds": 24,
+            "recall": 1.0,
+            "value_recall": 1.0
+          },
+          {
+            "day": 47,
+            "frauds": 47,
+            "recall": 0.9148936170212766,
+            "value_recall": 0.9918837276329483
+          },
+          {
+            "day": 48,
+            "frauds": 53,
+            "recall": 0.8679245283018868,
+            "value_recall": 0.929741204712857
+          },
+          {
+            "day": 49,
+            "frauds": 48,
+            "recall": 0.9375,
+            "value_recall": 0.9798218694405401
+          },
+          {
+            "day": 50,
+            "frauds": 53,
+            "recall": 0.7924528301886793,
+            "value_recall": 0.9158945564063561
+          },
+          {
+            "day": 51,
+            "frauds": 36,
+            "recall": 0.9444444444444444,
+            "value_recall": 0.881236583671111
+          },
+          {
+            "day": 52,
+            "frauds": 48,
+            "recall": 0.7916666666666666,
+            "value_recall": 0.866270551240273
+          },
+          {
+            "day": 53,
+            "frauds": 45,
+            "recall": 0.7777777777777778,
+            "value_recall": 0.9245755188406466
+          },
+          {
+            "day": 54,
+            "frauds": 69,
+            "recall": 0.6376811594202898,
+            "value_recall": 0.5289042023502557
+          },
+          {
+            "day": 55,
+            "frauds": 34,
+            "recall": 0.7941176470588235,
+            "value_recall": 0.6240750539297488
+          },
+          {
+            "day": 56,
+            "frauds": 48,
+            "recall": 0.8125,
+            "value_recall": 0.9057837770777363
+          },
+          {
+            "day": 57,
+            "frauds": 51,
+            "recall": 0.7843137254901961,
+            "value_recall": 0.9518019270023053
+          },
+          {
+            "day": 58,
+            "frauds": 63,
+            "recall": 0.746031746031746,
+            "value_recall": 0.8763570260276579
+          },
+          {
+            "day": 59,
+            "frauds": 42,
+            "recall": 0.9285714285714286,
+            "value_recall": 0.9409760320920452
+          }
+        ]
+      },
+      "share_of_frauds_to_marked_payee_by_day": {
+        "42": 0.133,
+        "43": 0.339,
+        "44": 0.468,
+        "45": 0.289,
+        "46": 0.208,
+        "47": 0.213,
+        "48": 0.113,
+        "49": 0.146,
+        "50": 0.0,
+        "51": 0.306,
+        "52": 0.042,
+        "53": 0.311,
+        "54": 0.159,
+        "55": 0.0,
+        "56": 0.146,
+        "57": 0.118,
+        "58": 0.19,
+        "59": 0.19
+      }
+    },
+    "seed7_aged0.0": {
+      "rounds": 135,
+      "schedules": {
+        "static": {
+          "overall": {
+            "pr_auc": 0.7364202215471916,
+            "recall_at_0.5pct_alerts": 0.7665130568356375,
+            "value_recall_at_0.5pct_alerts": 0.8586538006484297
+          },
+          "recall_before_drift": 0.984251968503937,
+          "recall_after_drift": 0.6020151133501259,
+          "recall_first_3_days_after_drift": 0.4818181818181818,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 32,
+              "recall": 0.96875,
+              "value_recall": 0.9908012902499937
+            },
+            {
+              "day": 43,
+              "frauds": 30,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 44,
+              "frauds": 27,
+              "recall": 0.9629629629629629,
+              "value_recall": 0.9528319549746675
+            },
+            {
+              "day": 45,
+              "frauds": 30,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 46,
+              "frauds": 48,
+              "recall": 0.9583333333333334,
+              "value_recall": 0.9737931304448838
+            },
+            {
+              "day": 47,
+              "frauds": 36,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 48,
+              "frauds": 29,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 49,
+              "frauds": 22,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 50,
+              "frauds": 45,
+              "recall": 0.28888888888888886,
+              "value_recall": 0.3139513798134018
+            },
+            {
+              "day": 51,
+              "frauds": 31,
+              "recall": 0.9032258064516129,
+              "value_recall": 0.8653826842708214
+            },
+            {
+              "day": 52,
+              "frauds": 34,
+              "recall": 0.35294117647058826,
+              "value_recall": 0.17187477327620662
+            },
+            {
+              "day": 53,
+              "frauds": 54,
+              "recall": 0.6481481481481481,
+              "value_recall": 0.7191148948711149
+            },
+            {
+              "day": 54,
+              "frauds": 32,
+              "recall": 0.59375,
+              "value_recall": 0.6776052972644313
+            },
+            {
+              "day": 55,
+              "frauds": 42,
+              "recall": 0.42857142857142855,
+              "value_recall": 0.7189697529948136
+            },
+            {
+              "day": 56,
+              "frauds": 28,
+              "recall": 0.5357142857142857,
+              "value_recall": 0.8100620632921248
+            },
+            {
+              "day": 57,
+              "frauds": 44,
+              "recall": 0.75,
+              "value_recall": 0.8256076390406443
+            },
+            {
+              "day": 58,
+              "frauds": 45,
+              "recall": 0.8222222222222222,
+              "value_recall": 0.810269308026005
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.6904761904761905,
+              "value_recall": 0.5641971725061518
+            }
+          ]
+        },
+        "weekly": {
+          "overall": {
+            "pr_auc": 0.7435717986641325,
+            "recall_at_0.5pct_alerts": 0.7403993855606759,
+            "value_recall_at_0.5pct_alerts": 0.8278167062885641
+          },
+          "recall_before_drift": 0.984251968503937,
+          "recall_after_drift": 0.5818639798488665,
+          "recall_first_3_days_after_drift": 0.4,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 32,
+              "recall": 0.96875,
+              "value_recall": 0.9908012902499937
+            },
+            {
+              "day": 43,
+              "frauds": 30,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 44,
+              "frauds": 27,
+              "recall": 0.9629629629629629,
+              "value_recall": 0.9528319549746675
+            },
+            {
+              "day": 45,
+              "frauds": 30,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 46,
+              "frauds": 48,
+              "recall": 0.9583333333333334,
+              "value_recall": 0.9737931304448838
+            },
+            {
+              "day": 47,
+              "frauds": 36,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 48,
+              "frauds": 29,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 49,
+              "frauds": 22,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 50,
+              "frauds": 45,
+              "recall": 0.28888888888888886,
+              "value_recall": 0.3139513798134018
+            },
+            {
+              "day": 51,
+              "frauds": 31,
+              "recall": 0.6129032258064516,
+              "value_recall": 0.6899173576313148
+            },
+            {
+              "day": 52,
+              "frauds": 34,
+              "recall": 0.35294117647058826,
+              "value_recall": 0.17187477327620662
+            },
+            {
+              "day": 53,
+              "frauds": 54,
+              "recall": 0.3888888888888889,
+              "value_recall": 0.4435083871785672
+            },
+            {
+              "day": 54,
+              "frauds": 32,
+              "recall": 0.59375,
+              "value_recall": 0.6776052972644313
+            },
+            {
+              "day": 55,
+              "frauds": 42,
+              "recall": 0.23809523809523808,
+              "value_recall": 0.6004619847676587
+            },
+            {
+              "day": 56,
+              "frauds": 28,
+              "recall": 0.75,
+              "value_recall": 0.8801296671951774
+            },
+            {
+              "day": 57,
+              "frauds": 44,
+              "recall": 0.8181818181818182,
+              "value_recall": 0.9155258046639125
+            },
+            {
+              "day": 58,
+              "frauds": 45,
+              "recall": 0.8888888888888888,
+              "value_recall": 0.9020474992826157
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.9523809523809523,
+              "value_recall": 0.9705736571163436
+            }
+          ]
+        },
+        "every_3_days": {
+          "overall": {
+            "pr_auc": 0.7982082718137233,
+            "recall_at_0.5pct_alerts": 0.7910906298003072,
+            "value_recall_at_0.5pct_alerts": 0.8689856830627286
+          },
+          "recall_before_drift": 0.9763779527559056,
+          "recall_after_drift": 0.6700251889168766,
+          "recall_first_3_days_after_drift": 0.41818181818181815,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 32,
+              "recall": 0.96875,
+              "value_recall": 0.9908012902499937
+            },
+            {
+              "day": 43,
+              "frauds": 30,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 44,
+              "frauds": 27,
+              "recall": 0.9629629629629629,
+              "value_recall": 0.9528319549746675
+            },
+            {
+              "day": 45,
+              "frauds": 30,
+              "recall": 0.9666666666666667,
+              "value_recall": 0.9734129154530077
+            },
+            {
+              "day": 46,
+              "frauds": 48,
+              "recall": 0.9375,
+              "value_recall": 0.9516652292287682
+            },
+            {
+              "day": 47,
+              "frauds": 36,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 48,
+              "frauds": 29,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 49,
+              "frauds": 22,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 50,
+              "frauds": 45,
+              "recall": 0.28888888888888886,
+              "value_recall": 0.3139513798134018
+            },
+            {
+              "day": 51,
+              "frauds": 31,
+              "recall": 0.6451612903225806,
+              "value_recall": 0.6942342765782831
+            },
+            {
+              "day": 52,
+              "frauds": 34,
+              "recall": 0.38235294117647056,
+              "value_recall": 0.24471835243639312
+            },
+            {
+              "day": 53,
+              "frauds": 54,
+              "recall": 0.46296296296296297,
+              "value_recall": 0.5258591535459529
+            },
+            {
+              "day": 54,
+              "frauds": 32,
+              "recall": 0.78125,
+              "value_recall": 0.8552619297787118
+            },
+            {
+              "day": 55,
+              "frauds": 42,
+              "recall": 0.8571428571428571,
+              "value_recall": 0.902813187888741
+            },
+            {
+              "day": 56,
+              "frauds": 28,
+              "recall": 0.75,
+              "value_recall": 0.8801296671951774
+            },
+            {
+              "day": 57,
+              "frauds": 44,
+              "recall": 0.8181818181818182,
+              "value_recall": 0.9155258046639125
+            },
+            {
+              "day": 58,
+              "frauds": 45,
+              "recall": 0.8666666666666667,
+              "value_recall": 0.8985383537685074
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.9047619047619048,
+              "value_recall": 0.951022432154881
+            }
+          ]
+        },
+        "daily": {
+          "overall": {
+            "pr_auc": 0.8365476701231483,
+            "recall_at_0.5pct_alerts": 0.837173579109063,
+            "value_recall_at_0.5pct_alerts": 0.9017536299971115
+          },
+          "recall_before_drift": 0.9763779527559056,
+          "recall_after_drift": 0.7229219143576826,
+          "recall_first_3_days_after_drift": 0.45454545454545453,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 32,
+              "recall": 0.96875,
+              "value_recall": 0.9908012902499937
+            },
+            {
+              "day": 43,
+              "frauds": 30,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 44,
+              "frauds": 27,
+              "recall": 0.9629629629629629,
+              "value_recall": 0.9528319549746675
+            },
+            {
+              "day": 45,
+              "frauds": 30,
+              "recall": 0.9666666666666667,
+              "value_recall": 0.9734129154530077
+            },
+            {
+              "day": 46,
+              "frauds": 48,
+              "recall": 0.9375,
+              "value_recall": 0.971644980545657
+            },
+            {
+              "day": 47,
+              "frauds": 36,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 48,
+              "frauds": 29,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 49,
+              "frauds": 22,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 50,
+              "frauds": 45,
+              "recall": 0.28888888888888886,
+              "value_recall": 0.3139513798134018
+            },
+            {
+              "day": 51,
+              "frauds": 31,
+              "recall": 0.6451612903225806,
+              "value_recall": 0.6942342765782831
+            },
+            {
+              "day": 52,
+              "frauds": 34,
+              "recall": 0.5,
+              "value_recall": 0.4940026197728211
+            },
+            {
+              "day": 53,
+              "frauds": 54,
+              "recall": 0.7592592592592593,
+              "value_recall": 0.7819625629457395
+            },
+            {
+              "day": 54,
+              "frauds": 32,
+              "recall": 0.78125,
+              "value_recall": 0.8552619297787118
+            },
+            {
+              "day": 55,
+              "frauds": 42,
+              "recall": 0.8809523809523809,
+              "value_recall": 0.9167435952761754
+            },
+            {
+              "day": 56,
+              "frauds": 28,
+              "recall": 0.75,
+              "value_recall": 0.8801296671951774
+            },
+            {
+              "day": 57,
+              "frauds": 44,
+              "recall": 0.8181818181818182,
+              "value_recall": 0.9155258046639125
+            },
+            {
+              "day": 58,
+              "frauds": 45,
+              "recall": 0.8222222222222222,
+              "value_recall": 0.8192116173413544
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.9523809523809523,
+              "value_recall": 0.9705736571163436
+            }
+          ]
+        },
+        "daily_mature2": {
+          "overall": {
+            "pr_auc": 0.8209231596791311,
+            "recall_at_0.5pct_alerts": 0.8064516129032258,
+            "value_recall_at_0.5pct_alerts": 0.8760230472322942
+          },
+          "recall_before_drift": 0.9921259842519685,
+          "recall_after_drift": 0.7103274559193955,
+          "recall_first_3_days_after_drift": 0.4909090909090909,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 32,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 43,
+              "frauds": 30,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 44,
+              "frauds": 27,
+              "recall": 0.9629629629629629,
+              "value_recall": 0.9528319549746675
+            },
+            {
+              "day": 45,
+              "frauds": 30,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 46,
+              "frauds": 48,
+              "recall": 0.9791666666666666,
+              "value_recall": 0.977080046353877
+            },
+            {
+              "day": 47,
+              "frauds": 36,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 48,
+              "frauds": 29,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 49,
+              "frauds": 22,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 50,
+              "frauds": 45,
+              "recall": 0.3111111111111111,
+              "value_recall": 0.31422218139088115
+            },
+            {
+              "day": 51,
+              "frauds": 31,
+              "recall": 0.9032258064516129,
+              "value_recall": 0.8653826842708214
+            },
+            {
+              "day": 52,
+              "frauds": 34,
+              "recall": 0.35294117647058826,
+              "value_recall": 0.17187477327620662
+            },
+            {
+              "day": 53,
+              "frauds": 54,
+              "recall": 0.5,
+              "value_recall": 0.5035934620397323
+            },
+            {
+              "day": 54,
+              "frauds": 32,
+              "recall": 0.78125,
+              "value_recall": 0.8552619297787118
+            },
+            {
+              "day": 55,
+              "frauds": 42,
+              "recall": 0.8571428571428571,
+              "value_recall": 0.9065270522302092
+            },
+            {
+              "day": 56,
+              "frauds": 28,
+              "recall": 0.7857142857142857,
+              "value_recall": 0.9007687446774224
+            },
+            {
+              "day": 57,
+              "frauds": 44,
+              "recall": 0.8181818181818182,
+              "value_recall": 0.9155258046639125
+            },
+            {
+              "day": 58,
+              "frauds": 45,
+              "recall": 0.9333333333333333,
+              "value_recall": 0.9273926552828704
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.9523809523809523,
+              "value_recall": 0.9705736571163436
+            }
+          ]
+        },
+        "daily_window21": {
+          "overall": {
+            "pr_auc": 0.8153244709383592,
+            "recall_at_0.5pct_alerts": 0.8202764976958525,
+            "value_recall_at_0.5pct_alerts": 0.8937726174625082
+          },
+          "recall_before_drift": 0.9803149606299213,
+          "recall_after_drift": 0.7002518891687658,
+          "recall_first_3_days_after_drift": 0.44545454545454544,
+          "daily": [
+            {
+              "day": 42,
+              "frauds": 32,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 43,
+              "frauds": 30,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 44,
+              "frauds": 27,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 45,
+              "frauds": 30,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 46,
+              "frauds": 48,
+              "recall": 0.8958333333333334,
+              "value_recall": 0.967398755948972
+            },
+            {
+              "day": 47,
+              "frauds": 36,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 48,
+              "frauds": 29,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 49,
+              "frauds": 22,
+              "recall": 1.0,
+              "value_recall": 1.0
+            },
+            {
+              "day": 50,
+              "frauds": 45,
+              "recall": 0.28888888888888886,
+              "value_recall": 0.3139513798134018
+            },
+            {
+              "day": 51,
+              "frauds": 31,
+              "recall": 0.6129032258064516,
+              "value_recall": 0.6899173576313148
+            },
+            {
+              "day": 52,
+              "frauds": 34,
+              "recall": 0.5,
+              "value_recall": 0.4338432612522057
+            },
+            {
+              "day": 53,
+              "frauds": 54,
+              "recall": 0.6851851851851852,
+              "value_recall": 0.7418989874584773
+            },
+            {
+              "day": 54,
+              "frauds": 32,
+              "recall": 0.75,
+              "value_recall": 0.7391555951422187
+            },
+            {
+              "day": 55,
+              "frauds": 42,
+              "recall": 0.8571428571428571,
+              "value_recall": 0.9144603647385311
+            },
+            {
+              "day": 56,
+              "frauds": 28,
+              "recall": 0.6785714285714286,
+              "value_recall": 0.8716304424582206
+            },
+            {
+              "day": 57,
+              "frauds": 44,
+              "recall": 0.8181818181818182,
+              "value_recall": 0.8983652355120287
+            },
+            {
+              "day": 58,
+              "frauds": 45,
+              "recall": 0.8444444444444444,
+              "value_recall": 0.8600501974267653
+            },
+            {
+              "day": 59,
+              "frauds": 42,
+              "recall": 0.9285714285714286,
+              "value_recall": 0.9641622081631847
+            }
+          ]
+        }
+      },
+      "static_without_marks": {
+        "overall": {
+          "pr_auc": 0.6943585868386596,
+          "recall_at_0.5pct_alerts": 0.6943164362519201,
+          "value_recall_at_0.5pct_alerts": 0.765486407998664
+        },
+        "recall_before_drift": 0.9921259842519685,
+        "recall_after_drift": 0.4987405541561713,
+        "daily": [
+          {
+            "day": 42,
+            "frauds": 32,
+            "recall": 1.0,
+            "value_recall": 1.0
+          },
+          {
+            "day": 43,
+            "frauds": 30,
+            "recall": 1.0,
+            "value_recall": 1.0
+          },
+          {
+            "day": 44,
+            "frauds": 27,
+            "recall": 1.0,
+            "value_recall": 1.0
+          },
+          {
+            "day": 45,
+            "frauds": 30,
+            "recall": 1.0,
+            "value_recall": 1.0
+          },
+          {
+            "day": 46,
+            "frauds": 48,
+            "recall": 0.9583333333333334,
+            "value_recall": 0.9737931304448838
+          },
+          {
+            "day": 47,
+            "frauds": 36,
+            "recall": 1.0,
+            "value_recall": 1.0
+          },
+          {
+            "day": 48,
+            "frauds": 29,
+            "recall": 1.0,
+            "value_recall": 1.0
+          },
+          {
+            "day": 49,
+            "frauds": 22,
+            "recall": 1.0,
+            "value_recall": 1.0
+          },
+          {
+            "day": 50,
+            "frauds": 45,
+            "recall": 0.28888888888888886,
+            "value_recall": 0.3139513798134018
+          },
+          {
+            "day": 51,
+            "frauds": 31,
+            "recall": 0.6129032258064516,
+            "value_recall": 0.6899173576313148
+          },
+          {
+            "day": 52,
+            "frauds": 34,
+            "recall": 0.35294117647058826,
+            "value_recall": 0.17187477327620662
+          },
+          {
+            "day": 53,
+            "frauds": 54,
+            "recall": 0.37037037037037035,
+            "value_recall": 0.4376051861348619
+          },
+          {
+            "day": 54,
+            "frauds": 32,
+            "recall": 0.59375,
+            "value_recall": 0.6776052972644313
+          },
+          {
+            "day": 55,
+            "frauds": 42,
+            "recall": 0.19047619047619047,
+            "value_recall": 0.26740967257171205
+          },
+          {
+            "day": 56,
+            "frauds": 28,
+            "recall": 0.35714285714285715,
+            "value_recall": 0.639629129128223
+          },
+          {
+            "day": 57,
+            "frauds": 44,
+            "recall": 0.75,
+            "value_recall": 0.8256076390406443
+          },
+          {
+            "day": 58,
+            "frauds": 45,
+            "recall": 0.8222222222222222,
+            "value_recall": 0.810269308026005
+          },
+          {
+            "day": 59,
+            "frauds": 42,
+            "recall": 0.6428571428571429,
+            "value_recall": 0.43245306751636625
+          }
+        ]
+      },
+      "share_of_frauds_to_marked_payee_by_day": {
+        "42": 0.219,
+        "43": 0.4,
+        "44": 0.111,
+        "45": 0.167,
+        "46": 0.0,
+        "47": 0.361,
+        "48": 0.276,
+        "49": 0.227,
+        "50": 0.2,
+        "51": 0.226,
+        "52": 0.088,
+        "53": 0.185,
+        "54": 0.062,
+        "55": 0.143,
+        "56": 0.393,
+        "57": 0.25,
+        "58": 0.2,
+        "59": 0.429
+      }
+    }
+  }
+}

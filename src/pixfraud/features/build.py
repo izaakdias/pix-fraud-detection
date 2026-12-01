@@ -42,7 +42,8 @@ def build_features(sim: SimOutput) -> tuple[pd.DataFrame, FeatureState]:
 
     out = pd.DataFrame(rows, columns=FEATURES)
     first_report = rep.groupby("tx_id").report_ts.min()
-    meta = tx[["tx_id", "ts", "payer_id", "payee_id", "amount", "typology", "attack_id", "is_fraud"]].copy()
+    meta_cols = ["tx_id", "ts", "payer_id", "payee_id", "amount", "typology", "attack_id", "is_fraud"]
+    meta = tx[meta_cols + (["tactic"] if "tactic" in tx else [])].copy()
     meta["report_ts"] = meta.tx_id.map(first_report).fillna(np.inf).to_numpy()
     acc = sim.accounts.set_index("account_id")
     meta["payer_kind"] = meta.payer_id.map(acc.kind)

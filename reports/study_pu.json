@@ -1,0 +1,382 @@
+{
+  "question": "Can we learn from frauds that are never reported?",
+  "per_seed": {
+    "7": {
+      "metrics": {
+        "matured": {
+          "pr_auc": 0.8672366699761888,
+          "recall_at_0.5pct_alerts": 0.8171355498721228,
+          "value_recall_at_0.5pct_alerts": 0.8720405392057682
+        },
+        "oracle": {
+          "pr_auc": 0.9384329683305567,
+          "recall_at_0.5pct_alerts": 0.8976982097186701,
+          "value_recall_at_0.5pct_alerts": 0.9069345952434087
+        },
+        "dict_propagation": {
+          "pr_auc": 0.8820383259858936,
+          "recall_at_0.5pct_alerts": 0.8363171355498721,
+          "value_recall_at_0.5pct_alerts": 0.8865991957243131
+        },
+        "elkan_noto": {
+          "pr_auc": 0.8448287238519511,
+          "recall_at_0.5pct_alerts": 0.7902813299232737,
+          "value_recall_at_0.5pct_alerts": 0.8801863780464062
+        },
+        "both": {
+          "pr_auc": 0.890993702581062,
+          "recall_at_0.5pct_alerts": 0.8235294117647058,
+          "value_recall_at_0.5pct_alerts": 0.8639705219956133
+        }
+      },
+      "gap_closed": {
+        "dict_propagation": 0.20789923566014662,
+        "elkan_noto": -0.31473470731168923,
+        "both": 0.3336835362791831
+      },
+      "labels": {
+        "window_h_chosen": 3.0,
+        "train_frauds": 1098,
+        "known_at_cutoff": 818,
+        "recovered_by_propagation": 209,
+        "propagation_false_positives": 15,
+        "propagation_precision": 0.9330357142857143,
+        "label_coverage_before": 0.7449908925318761,
+        "label_coverage_after": 0.9353369763205829,
+        "elkan_noto_c_estimate": 0.6176556045128927,
+        "true_report_rate_train": 0.7449908925318761
+      },
+      "window_sweep": [
+        {
+          "window_h": 3.0,
+          "valid_ap_reported_labels": 0.7658475530107834,
+          "label_precision": 0.9330357142857143,
+          "frauds_recovered": 209,
+          "test_pr_auc": 0.8820383259858936
+        },
+        {
+          "window_h": 6.0,
+          "valid_ap_reported_labels": 0.7571578460461069,
+          "label_precision": 0.9188191881918819,
+          "frauds_recovered": 249,
+          "test_pr_auc": 0.9058319322311111
+        },
+        {
+          "window_h": 12.0,
+          "valid_ap_reported_labels": 0.7478837153649341,
+          "label_precision": 0.8823529411764706,
+          "frauds_recovered": 270,
+          "test_pr_auc": 0.9121430274992064
+        },
+        {
+          "window_h": 24.0,
+          "valid_ap_reported_labels": 0.7594270454854173,
+          "label_precision": 0.826865671641791,
+          "frauds_recovered": 277,
+          "test_pr_auc": 0.9039101146555624
+        },
+        {
+          "window_h": 72.0,
+          "valid_ap_reported_labels": 0.7588255200462629,
+          "label_precision": 0.6326530612244898,
+          "frauds_recovered": 279,
+          "test_pr_auc": 0.8840925562543054
+        }
+      ]
+    },
+    "8": {
+      "metrics": {
+        "matured": {
+          "pr_auc": 0.863002616163799,
+          "recall_at_0.5pct_alerts": 0.7906137184115524,
+          "value_recall_at_0.5pct_alerts": 0.8067471298233738
+        },
+        "oracle": {
+          "pr_auc": 0.9118493471174097,
+          "recall_at_0.5pct_alerts": 0.8483754512635379,
+          "value_recall_at_0.5pct_alerts": 0.8765961307659864
+        },
+        "dict_propagation": {
+          "pr_auc": 0.8863010820593674,
+          "recall_at_0.5pct_alerts": 0.8182912154031288,
+          "value_recall_at_0.5pct_alerts": 0.8333405375125632
+        },
+        "elkan_noto": {
+          "pr_auc": 0.865382369050136,
+          "recall_at_0.5pct_alerts": 0.7966305655836342,
+          "value_recall_at_0.5pct_alerts": 0.8316058721448744
+        },
+        "both": {
+          "pr_auc": 0.89268593068529,
+          "recall_at_0.5pct_alerts": 0.8351383874849578,
+          "value_recall_at_0.5pct_alerts": 0.8423666950955983
+        }
+      },
+      "gap_closed": {
+        "dict_propagation": 0.4769708318391815,
+        "elkan_noto": 0.04871877482644624,
+        "both": 0.6076827239407476
+      },
+      "labels": {
+        "window_h_chosen": 3.0,
+        "train_frauds": 1115,
+        "known_at_cutoff": 825,
+        "recovered_by_propagation": 199,
+        "propagation_false_positives": 16,
+        "propagation_precision": 0.9255813953488372,
+        "label_coverage_before": 0.7399103139013453,
+        "label_coverage_after": 0.9183856502242153,
+        "elkan_noto_c_estimate": 0.5675740731914187,
+        "true_report_rate_train": 0.7399103139013453
+      },
+      "window_sweep": [
+        {
+          "window_h": 3.0,
+          "valid_ap_reported_labels": 0.7774489290314271,
+          "label_precision": 0.9255813953488372,
+          "frauds_recovered": 199,
+          "test_pr_auc": 0.8863010820593674
+        },
+        {
+          "window_h": 6.0,
+          "valid_ap_reported_labels": 0.7465915258419716,
+          "label_precision": 0.9214285714285714,
+          "frauds_recovered": 258,
+          "test_pr_auc": 0.9005156549395793
+        },
+        {
+          "window_h": 12.0,
+          "valid_ap_reported_labels": 0.7478785197739084,
+          "label_precision": 0.9144736842105263,
+          "frauds_recovered": 278,
+          "test_pr_auc": 0.8981102304066018
+        },
+        {
+          "window_h": 24.0,
+          "valid_ap_reported_labels": 0.7303809431269929,
+          "label_precision": 0.8726708074534162,
+          "frauds_recovered": 281,
+          "test_pr_auc": 0.9001718692830443
+        },
+        {
+          "window_h": 72.0,
+          "valid_ap_reported_labels": 0.7250785128028707,
+          "label_precision": 0.6908212560386473,
+          "frauds_recovered": 286,
+          "test_pr_auc": 0.8939931686639174
+        }
+      ]
+    },
+    "9": {
+      "metrics": {
+        "matured": {
+          "pr_auc": 0.8510846085236358,
+          "recall_at_0.5pct_alerts": 0.791566265060241,
+          "value_recall_at_0.5pct_alerts": 0.8543944195993408
+        },
+        "oracle": {
+          "pr_auc": 0.9397846478133466,
+          "recall_at_0.5pct_alerts": 0.8759036144578313,
+          "value_recall_at_0.5pct_alerts": 0.922467728341537
+        },
+        "dict_propagation": {
+          "pr_auc": 0.9277469118631635,
+          "recall_at_0.5pct_alerts": 0.8674698795180723,
+          "value_recall_at_0.5pct_alerts": 0.9176564849726951
+        },
+        "elkan_noto": {
+          "pr_auc": 0.8995250010099842,
+          "recall_at_0.5pct_alerts": 0.8253012048192772,
+          "value_recall_at_0.5pct_alerts": 0.9032897187874777
+        },
+        "both": {
+          "pr_auc": 0.9358836296755618,
+          "recall_at_0.5pct_alerts": 0.8771084337349397,
+          "value_recall_at_0.5pct_alerts": 0.9255897417922061
+        }
+      },
+      "gap_closed": {
+        "dict_propagation": 0.8642871407208106,
+        "elkan_noto": 0.5461146677526617,
+        "both": 0.9560201081191936
+      },
+      "labels": {
+        "window_h_chosen": 24.0,
+        "train_frauds": 1116,
+        "known_at_cutoff": 795,
+        "recovered_by_propagation": 303,
+        "propagation_false_positives": 37,
+        "propagation_precision": 0.8911764705882353,
+        "label_coverage_before": 0.7123655913978495,
+        "label_coverage_after": 0.9838709677419355,
+        "elkan_noto_c_estimate": 0.47076464707209054,
+        "true_report_rate_train": 0.7123655913978495
+      },
+      "window_sweep": [
+        {
+          "window_h": 3.0,
+          "valid_ap_reported_labels": 0.48216339880972964,
+          "label_precision": 0.9371980676328503,
+          "frauds_recovered": 194,
+          "test_pr_auc": 0.9035255622844856
+        },
+        {
+          "window_h": 6.0,
+          "valid_ap_reported_labels": 0.5203770756171225,
+          "label_precision": 0.9420289855072463,
+          "frauds_recovered": 260,
+          "test_pr_auc": 0.9197446478674314
+        },
+        {
+          "window_h": 12.0,
+          "valid_ap_reported_labels": 0.4983163079040026,
+          "label_precision": 0.9331210191082803,
+          "frauds_recovered": 293,
+          "test_pr_auc": 0.9313239657243748
+        },
+        {
+          "window_h": 24.0,
+          "valid_ap_reported_labels": 0.536170602380278,
+          "label_precision": 0.8911764705882353,
+          "frauds_recovered": 303,
+          "test_pr_auc": 0.9277469118631635
+        },
+        {
+          "window_h": 72.0,
+          "valid_ap_reported_labels": 0.5210899384749423,
+          "label_precision": 0.7006802721088435,
+          "frauds_recovered": 309,
+          "test_pr_auc": 0.895291442018074
+        }
+      ]
+    }
+  },
+  "summary": {
+    "matured": {
+      "pr_auc": {
+        "mean": 0.8604,
+        "std": 0.0068
+      },
+      "recall_at_0.5pct_alerts": {
+        "mean": 0.7998,
+        "std": 0.0123
+      },
+      "value_recall_at_0.5pct_alerts": {
+        "mean": 0.8444,
+        "std": 0.0276
+      }
+    },
+    "oracle": {
+      "pr_auc": {
+        "mean": 0.93,
+        "std": 0.0129
+      },
+      "recall_at_0.5pct_alerts": {
+        "mean": 0.874,
+        "std": 0.0202
+      },
+      "value_recall_at_0.5pct_alerts": {
+        "mean": 0.902,
+        "std": 0.019
+      }
+    },
+    "dict_propagation": {
+      "pr_auc": {
+        "mean": 0.8987,
+        "std": 0.0206
+      },
+      "recall_at_0.5pct_alerts": {
+        "mean": 0.8407,
+        "std": 0.0203
+      },
+      "value_recall_at_0.5pct_alerts": {
+        "mean": 0.8792,
+        "std": 0.0348
+      }
+    },
+    "elkan_noto": {
+      "pr_auc": {
+        "mean": 0.8699,
+        "std": 0.0226
+      },
+      "recall_at_0.5pct_alerts": {
+        "mean": 0.8041,
+        "std": 0.0152
+      },
+      "value_recall_at_0.5pct_alerts": {
+        "mean": 0.8717,
+        "std": 0.0299
+      }
+    },
+    "both": {
+      "pr_auc": {
+        "mean": 0.9065,
+        "std": 0.0208
+      },
+      "recall_at_0.5pct_alerts": {
+        "mean": 0.8453,
+        "std": 0.023
+      },
+      "value_recall_at_0.5pct_alerts": {
+        "mean": 0.8773,
+        "std": 0.0353
+      }
+    }
+  },
+  "gap_closed": {
+    "dict_propagation": {
+      "mean": 0.5164,
+      "std": 0.2694
+    },
+    "elkan_noto": {
+      "mean": 0.0934,
+      "std": 0.3529
+    },
+    "both": {
+      "mean": 0.6325,
+      "std": 0.2547
+    }
+  },
+  "labels": {
+    "window_h_chosen": {
+      "mean": 10.0,
+      "std": 9.8995
+    },
+    "train_frauds": {
+      "mean": 1109.6667,
+      "std": 8.2597
+    },
+    "known_at_cutoff": {
+      "mean": 812.6667,
+      "std": 12.8149
+    },
+    "recovered_by_propagation": {
+      "mean": 237.0,
+      "std": 46.8473
+    },
+    "propagation_false_positives": {
+      "mean": 22.6667,
+      "std": 10.1434
+    },
+    "propagation_precision": {
+      "mean": 0.9166,
+      "std": 0.0182
+    },
+    "label_coverage_before": {
+      "mean": 0.7324,
+      "std": 0.0143
+    },
+    "label_coverage_after": {
+      "mean": 0.9459,
+      "std": 0.0278
+    },
+    "elkan_noto_c_estimate": {
+      "mean": 0.552,
+      "std": 0.061
+    },
+    "true_report_rate_train": {
+      "mean": 0.7324,
+      "std": 0.0143
+    }
+  }
+}

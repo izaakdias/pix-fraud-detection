@@ -1,0 +1,556 @@
+{
+  "question": "What happens when the rings adapt to the model?",
+  "eta": 4.0,
+  "generations": [
+    {
+      "generation": 0,
+      "ring_mix_seen_in_training": {
+        "baseline": 1.0
+      },
+      "per_tactic_adaptive_defender": {
+        "aged_mule": {
+          "attacks": 78,
+          "recall": 0.6986301369863014,
+          "value_recall": 0.7874766648566738,
+          "attack_value_brl": 2188.703846153846,
+          "payoff_per_attack_brl": 465.15064102564105
+        },
+        "baseline": {
+          "attacks": 81,
+          "recall": 0.954337899543379,
+          "value_recall": 0.9585134901634857,
+          "attack_value_brl": 2094.168765432099,
+          "payoff_per_attack_brl": 86.87975308641974
+        },
+        "combo": {
+          "attacks": 59,
+          "recall": 0.30612244897959184,
+          "value_recall": 0.3168860942444909,
+          "attack_value_brl": 306.07372881355934,
+          "payoff_per_attack_brl": 209.08322033898304
+        },
+        "mimic": {
+          "attacks": 80,
+          "recall": 0.85,
+          "value_recall": 0.8488920771784012,
+          "attack_value_brl": 446.0768749999999,
+          "payoff_per_attack_brl": 67.40575000000001
+        },
+        "rat": {
+          "attacks": 75,
+          "recall": 0.9024390243902439,
+          "value_recall": 0.9410348018642504,
+          "attack_value_brl": 2214.6667999999995,
+          "payoff_per_attack_brl": 130.58826666666664
+        },
+        "slow": {
+          "attacks": 78,
+          "recall": 0.8181818181818182,
+          "value_recall": 0.8684865065222855,
+          "attack_value_brl": 1702.4274358974362,
+          "payoff_per_attack_brl": 223.89217948717948
+        }
+      },
+      "per_tactic_static_defender": {
+        "aged_mule": {
+          "attacks": 78,
+          "recall": 0.6986301369863014,
+          "value_recall": 0.7874766648566738,
+          "attack_value_brl": 2188.703846153846,
+          "payoff_per_attack_brl": 465.15064102564105
+        },
+        "baseline": {
+          "attacks": 81,
+          "recall": 0.954337899543379,
+          "value_recall": 0.9585134901634857,
+          "attack_value_brl": 2094.168765432099,
+          "payoff_per_attack_brl": 86.87975308641974
+        },
+        "combo": {
+          "attacks": 59,
+          "recall": 0.30612244897959184,
+          "value_recall": 0.3168860942444909,
+          "attack_value_brl": 306.07372881355934,
+          "payoff_per_attack_brl": 209.08322033898304
+        },
+        "mimic": {
+          "attacks": 80,
+          "recall": 0.85,
+          "value_recall": 0.8488920771784012,
+          "attack_value_brl": 446.0768749999999,
+          "payoff_per_attack_brl": 67.40575000000001
+        },
+        "rat": {
+          "attacks": 75,
+          "recall": 0.9024390243902439,
+          "value_recall": 0.9410348018642504,
+          "attack_value_brl": 2214.6667999999995,
+          "payoff_per_attack_brl": 130.58826666666664
+        },
+        "slow": {
+          "attacks": 78,
+          "recall": 0.8181818181818182,
+          "value_recall": 0.8684865065222855,
+          "attack_value_brl": 1702.4274358974362,
+          "payoff_per_attack_brl": 223.89217948717948
+        }
+      },
+      "ring_mix_next": {
+        "baseline": 0.6161,
+        "aged_mule": 0.2897,
+        "slow": 0.0364,
+        "mimic": 0.0095,
+        "rat": 0.0163,
+        "combo": 0.032
+      },
+      "adaptive_value_recall_vs_current_mix": 0.9585134901634857,
+      "adaptive_value_recall_vs_next_mix": 0.8838287569555189,
+      "static_value_recall_vs_next_mix": 0.8838287569555189,
+      "ring_payoff_per_attack_next_mix_brl": 205.89003833751886
+    },
+    {
+      "generation": 1,
+      "ring_mix_seen_in_training": {
+        "baseline": 0.6161,
+        "aged_mule": 0.2897,
+        "slow": 0.0364,
+        "mimic": 0.0095,
+        "rat": 0.0163,
+        "combo": 0.032
+      },
+      "per_tactic_adaptive_defender": {
+        "aged_mule": {
+          "attacks": 83,
+          "recall": 0.724,
+          "value_recall": 0.8280470043078252,
+          "attack_value_brl": 1987.8926506024095,
+          "payoff_per_attack_brl": 341.82409638554213
+        },
+        "baseline": {
+          "attacks": 85,
+          "recall": 0.9543568464730291,
+          "value_recall": 0.9642813222942442,
+          "attack_value_brl": 1902.814,
+          "payoff_per_attack_brl": 67.96600000000001
+        },
+        "combo": {
+          "attacks": 81,
+          "recall": 0.11538461538461539,
+          "value_recall": 0.09189466024921933,
+          "attack_value_brl": 295.05469135802474,
+          "payoff_per_attack_brl": 267.94074074074075
+        },
+        "mimic": {
+          "attacks": 66,
+          "recall": 0.8994708994708994,
+          "value_recall": 0.8931406912016414,
+          "attack_value_brl": 492.7124242424243,
+          "payoff_per_attack_brl": 52.65090909090909
+        },
+        "rat": {
+          "attacks": 79,
+          "recall": 0.9178743961352657,
+          "value_recall": 0.9503516517774734,
+          "attack_value_brl": 2415.112151898734,
+          "payoff_per_attack_brl": 119.90632911392406
+        },
+        "slow": {
+          "attacks": 79,
+          "recall": 0.816793893129771,
+          "value_recall": 0.8493704202537967,
+          "attack_value_brl": 2092.4546835443034,
+          "payoff_per_attack_brl": 315.18556962025315
+        }
+      },
+      "per_tactic_static_defender": {
+        "aged_mule": {
+          "attacks": 83,
+          "recall": 0.648,
+          "value_recall": 0.7500293493582142,
+          "attack_value_brl": 1987.8926506024095,
+          "payoff_per_attack_brl": 496.91481927710845
+        },
+        "baseline": {
+          "attacks": 85,
+          "recall": 0.921161825726141,
+          "value_recall": 0.8832089489257365,
+          "attack_value_brl": 1902.814,
+          "payoff_per_attack_brl": 222.2316470588235
+        },
+        "combo": {
+          "attacks": 81,
+          "recall": 0.14615384615384616,
+          "value_recall": 0.12392554968884195,
+          "attack_value_brl": 295.05469135802474,
+          "payoff_per_attack_brl": 258.4898765432099
+        },
+        "mimic": {
+          "attacks": 66,
+          "recall": 0.8888888888888888,
+          "value_recall": 0.9020720796629172,
+          "attack_value_brl": 492.7124242424243,
+          "payoff_per_attack_brl": 48.25030303030303
+        },
+        "rat": {
+          "attacks": 79,
+          "recall": 0.9082125603864735,
+          "value_recall": 0.9292507106884886,
+          "attack_value_brl": 2415.112151898734,
+          "payoff_per_attack_brl": 170.86746835443037
+        },
+        "slow": {
+          "attacks": 79,
+          "recall": 0.8244274809160306,
+          "value_recall": 0.8613961483793003,
+          "attack_value_brl": 2092.4546835443034,
+          "payoff_per_attack_brl": 290.0222784810126
+        }
+      },
+      "ring_mix_next": {
+        "baseline": 0.0645,
+        "aged_mule": 0.7725,
+        "slow": 0.1008,
+        "mimic": 0.0024,
+        "rat": 0.0065,
+        "combo": 0.0533
+      },
+      "adaptive_value_recall_vs_current_mix": 0.8918122207290625,
+      "adaptive_value_recall_vs_next_mix": 0.8006978032640772,
+      "static_value_recall_vs_next_mix": 0.7380037157506454,
+      "ring_payoff_per_attack_next_mix_brl": 315.400621678093
+    },
+    {
+      "generation": 2,
+      "ring_mix_seen_in_training": {
+        "baseline": 0.0645,
+        "aged_mule": 0.7725,
+        "slow": 0.1008,
+        "mimic": 0.0024,
+        "rat": 0.0065,
+        "combo": 0.0533
+      },
+      "per_tactic_adaptive_defender": {
+        "aged_mule": {
+          "attacks": 80,
+          "recall": 0.8,
+          "value_recall": 0.897575233805608,
+          "attack_value_brl": 2430.2239999999997,
+          "payoff_per_attack_brl": 248.915125
+        },
+        "baseline": {
+          "attacks": 94,
+          "recall": 0.8144329896907216,
+          "value_recall": 0.9403497354128412,
+          "attack_value_brl": 1949.765744680851,
+          "payoff_per_attack_brl": 116.3040425531915
+        },
+        "combo": {
+          "attacks": 76,
+          "recall": 0.3178294573643411,
+          "value_recall": 0.31065124143705103,
+          "attack_value_brl": 280.52697368421053,
+          "payoff_per_attack_brl": 193.38092105263158
+        },
+        "mimic": {
+          "attacks": 87,
+          "recall": 0.5702479338842975,
+          "value_recall": 0.6594623854505561,
+          "attack_value_brl": 477.34494252873566,
+          "payoff_per_attack_brl": 162.553908045977
+        },
+        "rat": {
+          "attacks": 96,
+          "recall": 0.7465277777777778,
+          "value_recall": 0.9177264524843761,
+          "attack_value_brl": 2387.5041666666666,
+          "payoff_per_attack_brl": 196.4284375
+        },
+        "slow": {
+          "attacks": 77,
+          "recall": 0.7984496124031008,
+          "value_recall": 0.8909470180290735,
+          "attack_value_brl": 2602.4559740259742,
+          "payoff_per_attack_brl": 283.80558441558446
+        }
+      },
+      "per_tactic_static_defender": {
+        "aged_mule": {
+          "attacks": 80,
+          "recall": 0.6666666666666666,
+          "value_recall": 0.8200521844899894,
+          "attack_value_brl": 2430.2239999999997,
+          "payoff_per_attack_brl": 437.3134999999999
+        },
+        "baseline": {
+          "attacks": 94,
+          "recall": 0.8762886597938144,
+          "value_recall": 0.9481656770769734,
+          "attack_value_brl": 1949.765744680851,
+          "payoff_per_attack_brl": 101.06478723404256
+        },
+        "combo": {
+          "attacks": 76,
+          "recall": 0.09302325581395349,
+          "value_recall": 0.09930745941027352,
+          "attack_value_brl": 280.52697368421053,
+          "payoff_per_attack_brl": 252.66855263157896
+        },
+        "mimic": {
+          "attacks": 87,
+          "recall": 0.8553719008264463,
+          "value_recall": 0.8645985059600505,
+          "attack_value_brl": 477.34494252873566,
+          "payoff_per_attack_brl": 64.63321839080461
+        },
+        "rat": {
+          "attacks": 96,
+          "recall": 0.8784722222222222,
+          "value_recall": 0.9556099378535116,
+          "attack_value_brl": 2387.5041666666666,
+          "payoff_per_attack_brl": 105.98145833333335
+        },
+        "slow": {
+          "attacks": 77,
+          "recall": 0.8294573643410853,
+          "value_recall": 0.8387958806743541,
+          "attack_value_brl": 2602.4559740259742,
+          "payoff_per_attack_brl": 419.52662337662343
+        }
+      },
+      "ring_mix_next": {
+        "baseline": 0.0122,
+        "aged_mule": 0.7534,
+        "slow": 0.1858,
+        "mimic": 0.0059,
+        "rat": 0.0114,
+        "combo": 0.0313
+      },
+      "adaptive_value_recall_vs_current_mix": 0.8679425283011156,
+      "adaptive_value_recall_vs_next_mix": 0.8773196973604434,
+      "static_value_recall_vs_next_mix": 0.8043466196406279,
+      "ring_payoff_per_attack_next_mix_brl": 250.93381715248313
+    },
+    {
+      "generation": 3,
+      "ring_mix_seen_in_training": {
+        "baseline": 0.0122,
+        "aged_mule": 0.7534,
+        "slow": 0.1858,
+        "mimic": 0.0059,
+        "rat": 0.0114,
+        "combo": 0.0313
+      },
+      "per_tactic_adaptive_defender": {
+        "aged_mule": {
+          "attacks": 73,
+          "recall": 0.7875647668393783,
+          "value_recall": 0.9309212620614925,
+          "attack_value_brl": 2190.3454794520553,
+          "payoff_per_attack_brl": 151.30630136986304
+        },
+        "baseline": {
+          "attacks": 87,
+          "recall": 0.8694029850746269,
+          "value_recall": 0.9623550255484369,
+          "attack_value_brl": 3237.4610344827593,
+          "payoff_per_attack_brl": 121.8741379310345
+        },
+        "combo": {
+          "attacks": 89,
+          "recall": 0.1794871794871795,
+          "value_recall": 0.2091261643870771,
+          "attack_value_brl": 280.2265168539326,
+          "payoff_per_attack_brl": 221.6238202247191
+        },
+        "mimic": {
+          "attacks": 89,
+          "recall": 0.83399209486166,
+          "value_recall": 0.8682695718711322,
+          "attack_value_brl": 474.1484269662922,
+          "payoff_per_attack_brl": 62.459775280898874
+        },
+        "rat": {
+          "attacks": 88,
+          "recall": 0.8816793893129771,
+          "value_recall": 0.9395269283603099,
+          "attack_value_brl": 2727.1623863636364,
+          "payoff_per_attack_brl": 164.91988636363635
+        },
+        "slow": {
+          "attacks": 98,
+          "recall": 0.8181818181818182,
+          "value_recall": 0.8724894009294485,
+          "attack_value_brl": 1895.5503061224485,
+          "payoff_per_attack_brl": 241.70275510204084
+        }
+      },
+      "per_tactic_static_defender": {
+        "aged_mule": {
+          "attacks": 73,
+          "recall": 0.6424870466321243,
+          "value_recall": 0.7958442409973231,
+          "attack_value_brl": 2190.3454794520553,
+          "payoff_per_attack_brl": 447.17164383561646
+        },
+        "baseline": {
+          "attacks": 87,
+          "recall": 0.8283582089552238,
+          "value_recall": 0.8553964755480481,
+          "attack_value_brl": 3237.4610344827593,
+          "payoff_per_attack_brl": 468.148275862069
+        },
+        "combo": {
+          "attacks": 89,
+          "recall": 0.07692307692307693,
+          "value_recall": 0.10523228399497042,
+          "attack_value_brl": 280.2265168539326,
+          "payoff_per_attack_brl": 250.73764044943817
+        },
+        "mimic": {
+          "attacks": 89,
+          "recall": 0.8814229249011858,
+          "value_recall": 0.8813193422341319,
+          "attack_value_brl": 474.1484269662922,
+          "payoff_per_attack_brl": 56.27224719101124
+        },
+        "rat": {
+          "attacks": 88,
+          "recall": 0.8129770992366412,
+          "value_recall": 0.8399122731173831,
+          "attack_value_brl": 2727.1623863636364,
+          "payoff_per_attack_brl": 436.58522727272725
+        },
+        "slow": {
+          "attacks": 98,
+          "recall": 0.806060606060606,
+          "value_recall": 0.8621906308722043,
+          "attack_value_brl": 1895.5503061224485,
+          "payoff_per_attack_brl": 261.2245918367347
+        }
+      },
+      "ring_mix_next": {
+        "baseline": 0.0099,
+        "aged_mule": 0.4051,
+        "slow": 0.4787,
+        "mimic": 0.0029,
+        "rat": 0.0197,
+        "combo": 0.0837
+      },
+      "adaptive_value_recall_vs_current_mix": 0.8975843872441736,
+      "adaptive_value_recall_vs_next_mix": 0.84283471644529,
+      "static_value_recall_vs_next_mix": 0.7715056221777359,
+      "ring_payoff_per_attack_next_mix_brl": 200.18381438028294
+    },
+    {
+      "generation": 4,
+      "ring_mix_seen_in_training": {
+        "baseline": 0.0099,
+        "aged_mule": 0.4051,
+        "slow": 0.4787,
+        "mimic": 0.0029,
+        "rat": 0.0197,
+        "combo": 0.0837
+      },
+      "per_tactic_adaptive_defender": {
+        "aged_mule": {
+          "attacks": 85,
+          "recall": 0.8,
+          "value_recall": 0.72161712030154,
+          "attack_value_brl": 1489.2645882352942,
+          "payoff_per_attack_brl": 414.58576470588235
+        },
+        "baseline": {
+          "attacks": 83,
+          "recall": 0.934156378600823,
+          "value_recall": 0.9493583645282637,
+          "attack_value_brl": 2228.6985542168677,
+          "payoff_per_attack_brl": 112.86493975903613
+        },
+        "combo": {
+          "attacks": 75,
+          "recall": 0.3488372093023256,
+          "value_recall": 0.36328316237258496,
+          "attack_value_brl": 297.9501333333333,
+          "payoff_per_attack_brl": 189.70986666666667
+        },
+        "mimic": {
+          "attacks": 87,
+          "recall": 0.875,
+          "value_recall": 0.9190181895455607,
+          "attack_value_brl": 391.6105747126437,
+          "payoff_per_attack_brl": 31.71333333333333
+        },
+        "rat": {
+          "attacks": 75,
+          "recall": 0.9247787610619469,
+          "value_recall": 0.9609883403346782,
+          "attack_value_brl": 2404.3,
+          "payoff_per_attack_brl": 93.79573333333333
+        },
+        "slow": {
+          "attacks": 81,
+          "recall": 0.9214285714285714,
+          "value_recall": 0.971449599206202,
+          "attack_value_brl": 2825.858148148148,
+          "payoff_per_attack_brl": 80.67938271604937
+        }
+      },
+      "per_tactic_static_defender": {
+        "aged_mule": {
+          "attacks": 85,
+          "recall": 0.5813953488372093,
+          "value_recall": 0.6534678110767501,
+          "attack_value_brl": 1489.2645882352942,
+          "payoff_per_attack_brl": 516.0781176470588
+        },
+        "baseline": {
+          "attacks": 83,
+          "recall": 0.8436213991769548,
+          "value_recall": 0.8781115328098446,
+          "attack_value_brl": 2228.6985542168677,
+          "payoff_per_attack_brl": 271.65265060240955
+        },
+        "combo": {
+          "attacks": 75,
+          "recall": 0.10077519379844961,
+          "value_recall": 0.06680178249067203,
+          "attack_value_brl": 297.9501333333333,
+          "payoff_per_attack_brl": 278.04653333333334
+        },
+        "mimic": {
+          "attacks": 87,
+          "recall": 0.7962962962962963,
+          "value_recall": 0.8720491738802212,
+          "attack_value_brl": 391.6105747126437,
+          "payoff_per_attack_brl": 50.10689655172414
+        },
+        "rat": {
+          "attacks": 75,
+          "recall": 0.8938053097345132,
+          "value_recall": 0.9554241428551623,
+          "attack_value_brl": 2404.3,
+          "payoff_per_attack_brl": 107.17373333333335
+        },
+        "slow": {
+          "attacks": 81,
+          "recall": 0.8285714285714286,
+          "value_recall": 0.8846816815309375,
+          "attack_value_brl": 2825.858148148148,
+          "payoff_per_attack_brl": 325.8732098765432
+        }
+      },
+      "ring_mix_next": {
+        "baseline": 0.0034,
+        "aged_mule": 0.923,
+        "slow": 0.0432,
+        "mimic": 0.0012,
+        "rat": 0.0038,
+        "combo": 0.0254
+      },
+      "adaptive_value_recall_vs_current_mix": 0.8187620901278533,
+      "adaptive_value_recall_vs_next_mix": 0.7252290130084157,
+      "static_value_recall_vs_next_mix": 0.6507284535042993,
+      "ring_payoff_per_attack_next_mix_brl": 391.74486135204353
+    }
+  ]
+}

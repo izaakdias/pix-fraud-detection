@@ -1,0 +1,410 @@
+{
+  "question": "Do graph-learning features beat hand-built, real-time graph features?",
+  "summary": {
+    "hand_built (main model)": {
+      "pr_auc": {
+        "mean": 0.8604,
+        "std": 0.0068
+      },
+      "recall_at_0.5pct_alerts": {
+        "mean": 0.7998,
+        "std": 0.0123
+      },
+      "value_recall_at_0.5pct_alerts": {
+        "mean": 0.8444,
+        "std": 0.0276
+      },
+      "recall_account_takeover": {
+        "mean": 0.9927,
+        "std": 0.0034
+      },
+      "recall_fake_relative": {
+        "mean": 0.7633,
+        "std": 0.0213
+      },
+      "recall_qr_tamper": {
+        "mean": 0.6957,
+        "std": 0.0922
+      },
+      "recall_social_engineering": {
+        "mean": 0.74,
+        "std": 0.0281
+      }
+    },
+    "no_graph_features": {
+      "pr_auc": {
+        "mean": 0.8474,
+        "std": 0.0052
+      },
+      "recall_at_0.5pct_alerts": {
+        "mean": 0.7999,
+        "std": 0.0058
+      },
+      "value_recall_at_0.5pct_alerts": {
+        "mean": 0.8462,
+        "std": 0.0225
+      },
+      "recall_account_takeover": {
+        "mean": 0.9843,
+        "std": 0.0041
+      },
+      "recall_fake_relative": {
+        "mean": 0.7541,
+        "std": 0.0123
+      },
+      "recall_qr_tamper": {
+        "mean": 0.6762,
+        "std": 0.1211
+      },
+      "recall_social_engineering": {
+        "mean": 0.7481,
+        "std": 0.0124
+      }
+    },
+    "hand_built + risk_ppr": {
+      "pr_auc": {
+        "mean": 0.8363,
+        "std": 0.0274
+      },
+      "recall_at_0.5pct_alerts": {
+        "mean": 0.7779,
+        "std": 0.0397
+      },
+      "value_recall_at_0.5pct_alerts": {
+        "mean": 0.8147,
+        "std": 0.0372
+      },
+      "recall_account_takeover": {
+        "mean": 0.9907,
+        "std": 0.0063
+      },
+      "recall_fake_relative": {
+        "mean": 0.7501,
+        "std": 0.0297
+      },
+      "recall_qr_tamper": {
+        "mean": 0.6397,
+        "std": 0.0619
+      },
+      "recall_social_engineering": {
+        "mean": 0.711,
+        "std": 0.0679
+      }
+    },
+    "hand_built + svd16": {
+      "pr_auc": {
+        "mean": 0.772,
+        "std": 0.0265
+      },
+      "recall_at_0.5pct_alerts": {
+        "mean": 0.7134,
+        "std": 0.022
+      },
+      "value_recall_at_0.5pct_alerts": {
+        "mean": 0.7124,
+        "std": 0.0282
+      },
+      "recall_account_takeover": {
+        "mean": 0.9733,
+        "std": 0.022
+      },
+      "recall_fake_relative": {
+        "mean": 0.7044,
+        "std": 0.0345
+      },
+      "recall_qr_tamper": {
+        "mean": 0.7062,
+        "std": 0.0992
+      },
+      "recall_social_engineering": {
+        "mean": 0.6118,
+        "std": 0.0112
+      }
+    },
+    "hand_built + ppr + svd16": {
+      "pr_auc": {
+        "mean": 0.7323,
+        "std": 0.0651
+      },
+      "recall_at_0.5pct_alerts": {
+        "mean": 0.7067,
+        "std": 0.0426
+      },
+      "value_recall_at_0.5pct_alerts": {
+        "mean": 0.7116,
+        "std": 0.0434
+      },
+      "recall_account_takeover": {
+        "mean": 0.9786,
+        "std": 0.0234
+      },
+      "recall_fake_relative": {
+        "mean": 0.6758,
+        "std": 0.0323
+      },
+      "recall_qr_tamper": {
+        "mean": 0.6255,
+        "std": 0.0479
+      },
+      "recall_social_engineering": {
+        "mean": 0.6105,
+        "std": 0.0396
+      },
+      "gain_share_ppr": {
+        "mean": 0.0101,
+        "std": 0.0083
+      },
+      "gain_share_svd": {
+        "mean": 0.2625,
+        "std": 0.042
+      },
+      "gain_share_hand_graph": {
+        "mean": 0.2938,
+        "std": 0.1553
+      }
+    },
+    "no_hand_graph + ppr + svd16": {
+      "pr_auc": {
+        "mean": 0.7618,
+        "std": 0.0447
+      },
+      "recall_at_0.5pct_alerts": {
+        "mean": 0.6875,
+        "std": 0.019
+      },
+      "value_recall_at_0.5pct_alerts": {
+        "mean": 0.6877,
+        "std": 0.0264
+      },
+      "recall_account_takeover": {
+        "mean": 0.9043,
+        "std": 0.0429
+      },
+      "recall_fake_relative": {
+        "mean": 0.6961,
+        "std": 0.0442
+      },
+      "recall_qr_tamper": {
+        "mean": 0.6849,
+        "std": 0.1001
+      },
+      "recall_social_engineering": {
+        "mean": 0.6004,
+        "std": 0.0163
+      }
+    }
+  },
+  "timing_seed7": {
+    "svd_basis_s": 0.9,
+    "daily_ppr_s_mean": 0.023,
+    "daily_foldin_s_mean": 0.013,
+    "graph_nodes": 85759,
+    "visible_edges": 1504199
+  },
+  "per_seed": {
+    "7": {
+      "metrics": {
+        "hand_built (main model)": {
+          "pr_auc": 0.8672366699761888,
+          "recall_at_0.5pct_alerts": 0.8171355498721228,
+          "value_recall_at_0.5pct_alerts": 0.8720405392057682,
+          "recall_account_takeover": 0.9950738916256158,
+          "recall_fake_relative": 0.7752808988764045,
+          "recall_qr_tamper": 0.5957446808510638,
+          "recall_social_engineering": 0.7674943566591422
+        },
+        "no_graph_features": {
+          "pr_auc": 0.8404084187879489,
+          "recall_at_0.5pct_alerts": 0.80306905370844,
+          "value_recall_at_0.5pct_alerts": 0.8375716854510817,
+          "recall_account_takeover": 0.9901477832512315,
+          "recall_fake_relative": 0.7415730337078652,
+          "recall_qr_tamper": 0.5531914893617021,
+          "recall_social_engineering": 0.7584650112866818
+        },
+        "hand_built + risk_ppr": {
+          "pr_auc": 0.8730678521348472,
+          "recall_at_0.5pct_alerts": 0.829923273657289,
+          "value_recall_at_0.5pct_alerts": 0.8669996169826203,
+          "recall_account_takeover": 0.9950738916256158,
+          "recall_fake_relative": 0.7752808988764045,
+          "recall_qr_tamper": 0.5957446808510638,
+          "recall_social_engineering": 0.7900677200902935
+        },
+        "hand_built + svd16": {
+          "pr_auc": 0.7995464435518119,
+          "recall_at_0.5pct_alerts": 0.7276214833759591,
+          "value_recall_at_0.5pct_alerts": 0.7386948411320529,
+          "recall_account_takeover": 0.9950738916256158,
+          "recall_fake_relative": 0.6966292134831461,
+          "recall_qr_tamper": 0.723404255319149,
+          "recall_social_engineering": 0.6139954853273137
+        },
+        "hand_built + ppr + svd16": {
+          "pr_auc": 0.8222586654923133,
+          "recall_at_0.5pct_alerts": 0.7544757033248082,
+          "value_recall_at_0.5pct_alerts": 0.7689551252876865,
+          "recall_account_takeover": 0.9950738916256158,
+          "recall_fake_relative": 0.7191011235955056,
+          "recall_qr_tamper": 0.6595744680851063,
+          "recall_social_engineering": 0.6613995485327314,
+          "gain_share_ppr": 0.02179274378186912,
+          "gain_share_svd": 0.30926415006207564,
+          "gain_share_hand_graph": 0.07623421184566806
+        },
+        "no_hand_graph + ppr + svd16": {
+          "pr_auc": 0.7824345160923297,
+          "recall_at_0.5pct_alerts": 0.6994884910485933,
+          "value_recall_at_0.5pct_alerts": 0.7204158340375009,
+          "recall_account_takeover": 0.9359605911330049,
+          "recall_fake_relative": 0.6966292134831461,
+          "recall_qr_tamper": 0.6595744680851063,
+          "recall_social_engineering": 0.5959367945823928
+        }
+      },
+      "timing": {
+        "svd_basis_s": 0.9,
+        "daily_ppr_s_mean": 0.023,
+        "daily_foldin_s_mean": 0.013,
+        "graph_nodes": 85759,
+        "visible_edges": 1504199
+      }
+    },
+    "8": {
+      "metrics": {
+        "hand_built (main model)": {
+          "pr_auc": 0.863002616163799,
+          "recall_at_0.5pct_alerts": 0.7906137184115524,
+          "value_recall_at_0.5pct_alerts": 0.8067471298233738,
+          "recall_account_takeover": 0.9878787878787879,
+          "recall_fake_relative": 0.7333333333333333,
+          "recall_qr_tamper": 0.6730769230769231,
+          "recall_social_engineering": 0.7510121457489879
+        },
+        "no_graph_features": {
+          "pr_auc": 0.8486983489591314,
+          "recall_at_0.5pct_alerts": 0.7918170878459687,
+          "value_recall_at_0.5pct_alerts": 0.823900160459304,
+          "recall_account_takeover": 0.9818181818181818,
+          "recall_fake_relative": 0.75,
+          "recall_qr_tamper": 0.6346153846153846,
+          "recall_social_engineering": 0.7550607287449392
+        },
+        "hand_built + risk_ppr": {
+          "pr_auc": 0.8283141990803923,
+          "recall_at_0.5pct_alerts": 0.7701564380264742,
+          "value_recall_at_0.5pct_alerts": 0.7830640389566322,
+          "recall_account_takeover": 0.9818181818181818,
+          "recall_fake_relative": 0.7666666666666667,
+          "recall_qr_tamper": 0.5961538461538461,
+          "recall_social_engineering": 0.7186234817813765
+        },
+        "hand_built + svd16": {
+          "pr_auc": 0.736150063441379,
+          "recall_at_0.5pct_alerts": 0.6823104693140795,
+          "value_recall_at_0.5pct_alerts": 0.7252380802295343,
+          "recall_account_takeover": 0.9818181818181818,
+          "recall_fake_relative": 0.6666666666666666,
+          "recall_qr_tamper": 0.5769230769230769,
+          "recall_social_engineering": 0.597165991902834
+        },
+        "hand_built + ppr + svd16": {
+          "pr_auc": 0.6702906320190292,
+          "recall_at_0.5pct_alerts": 0.6510228640192539,
+          "value_recall_at_0.5pct_alerts": 0.7019252778020001,
+          "recall_account_takeover": 0.9454545454545454,
+          "recall_fake_relative": 0.6416666666666667,
+          "recall_qr_tamper": 0.5576923076923077,
+          "recall_social_engineering": 0.5647773279352226,
+          "gain_share_ppr": 0.004516194308704164,
+          "gain_share_svd": 0.2708545918788568,
+          "gain_share_hand_graph": 0.3764806329078433
+        },
+        "no_hand_graph + ppr + svd16": {
+          "pr_auc": 0.6996303521462224,
+          "recall_at_0.5pct_alerts": 0.6606498194945848,
+          "value_recall_at_0.5pct_alerts": 0.6868225041184789,
+          "recall_account_takeover": 0.9333333333333333,
+          "recall_fake_relative": 0.6416666666666667,
+          "recall_qr_tamper": 0.5769230769230769,
+          "recall_social_engineering": 0.582995951417004
+        }
+      },
+      "timing": {
+        "svd_basis_s": 1.08,
+        "daily_ppr_s_mean": 0.024,
+        "daily_foldin_s_mean": 0.013,
+        "graph_nodes": 85655,
+        "visible_edges": 1727652
+      }
+    },
+    "9": {
+      "metrics": {
+        "hand_built (main model)": {
+          "pr_auc": 0.8510846085236358,
+          "recall_at_0.5pct_alerts": 0.791566265060241,
+          "value_recall_at_0.5pct_alerts": 0.8543944195993408,
+          "recall_account_takeover": 0.995260663507109,
+          "recall_fake_relative": 0.78125,
+          "recall_qr_tamper": 0.8181818181818182,
+          "recall_social_engineering": 0.7014613778705637
+        },
+        "no_graph_features": {
+          "pr_auc": 0.8529829256391238,
+          "recall_at_0.5pct_alerts": 0.8048192771084337,
+          "value_recall_at_0.5pct_alerts": 0.8770538000192466,
+          "recall_account_takeover": 0.981042654028436,
+          "recall_fake_relative": 0.7708333333333334,
+          "recall_qr_tamper": 0.8409090909090909,
+          "recall_social_engineering": 0.7306889352818372
+        },
+        "hand_built + risk_ppr": {
+          "pr_auc": 0.8074216675251391,
+          "recall_at_0.5pct_alerts": 0.7337349397590361,
+          "value_recall_at_0.5pct_alerts": 0.7941455175597149,
+          "recall_account_takeover": 0.995260663507109,
+          "recall_fake_relative": 0.7083333333333334,
+          "recall_qr_tamper": 0.7272727272727273,
+          "recall_social_engineering": 0.6242171189979123
+        },
+        "hand_built + svd16": {
+          "pr_auc": 0.7802421316104382,
+          "recall_at_0.5pct_alerts": 0.7301204819277108,
+          "value_recall_at_0.5pct_alerts": 0.6733956148477924,
+          "recall_account_takeover": 0.943127962085308,
+          "recall_fake_relative": 0.75,
+          "recall_qr_tamper": 0.8181818181818182,
+          "recall_social_engineering": 0.6242171189979123
+        },
+        "hand_built + ppr + svd16": {
+          "pr_auc": 0.7042421143783585,
+          "recall_at_0.5pct_alerts": 0.7144578313253012,
+          "value_recall_at_0.5pct_alerts": 0.6640221435323133,
+          "recall_account_takeover": 0.995260663507109,
+          "recall_fake_relative": 0.6666666666666666,
+          "recall_qr_tamper": 0.6590909090909091,
+          "recall_social_engineering": 0.605427974947808,
+          "gain_share_ppr": 0.003941639150839507,
+          "gain_share_svd": 0.20730889051515922,
+          "gain_share_hand_graph": 0.42868400006367413
+        },
+        "no_hand_graph + ppr + svd16": {
+          "pr_auc": 0.803208079470729,
+          "recall_at_0.5pct_alerts": 0.7024096385542169,
+          "value_recall_at_0.5pct_alerts": 0.6558889611162121,
+          "recall_account_takeover": 0.8436018957345972,
+          "recall_fake_relative": 0.75,
+          "recall_qr_tamper": 0.8181818181818182,
+          "recall_social_engineering": 0.6221294363256785
+        }
+      },
+      "timing": {
+        "svd_basis_s": 0.7,
+        "daily_ppr_s_mean": 0.022,
+        "daily_foldin_s_mean": 0.012,
+        "graph_nodes": 85648,
+        "visible_edges": 1561718
+      }
+    }
+  }
+}

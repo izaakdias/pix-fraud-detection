@@ -3,6 +3,7 @@
 pixfraud pipeline     simulate the Pix stream, build features, run experiments, save the model
 pixfraud benchmark    the same model recipe on real card-fraud data (ULB, OpenML 1597)
 pixfraud serve-bench  latency of the scoring API under load
+pixfraud study NAME   follow-up studies (pu, retrain, drift, adaptive, graph, costs, ieee)
 """
 
 from __future__ import annotations
@@ -33,7 +34,10 @@ def cmd_pipeline(args) -> None:
     cfg = SimConfig(seed=args.seed, n_customers=args.customers)
     if args.aged_before is not None:  # ablation: mule tactics never seen before the drift
         cfg = replace(cfg, p_aged_mule_before_drift=args.aged_before)
+    if args.no_drift:  # control world for the drift detector: the rings never change
+        cfg = replace(cfg, drift_start_day=None)
     tag = f"seed{args.seed}" + (f"_aged{args.aged_before}" if args.aged_before is not None else "")
+    tag += "_nodrift" if args.no_drift else ""
     sim = simulate(cfg)
     df, state = build_features(sim)
     (DATA / "processed").mkdir(parents=True, exist_ok=True)
@@ -75,6 +79,18 @@ def cmd_serve_bench(args) -> None:
     print(json.dumps(res, indent=2))
 
 
+STUDIES = ("pu", "retrain", "drift", "adaptive", "graph", "costs", "ieee")
+
+
+def cmd_study(args) -> None:
+    import importlib
+
+    mod = importlib.import_module(f"pixfraud.studies.{args.name}")
+    res = mod.run()
+    keep = {k: v for k, v in res.items() if not k.startswith("per_")}
+    print(json.dumps(keep, indent=2, default=float)[:20_000])
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(prog="pixfraud")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -83,12 +99,16 @@ def main() -> None:
     p.add_argument("--customers", type=int, default=40_000)
     p.add_argument("--aged-before", type=float, default=None)
     p.add_argument("--no-save", action="store_true")
+    p.add_argument("--no-drift", action="store_true")
     p.set_defaults(fn=cmd_pipeline)
     b = sub.add_parser("benchmark")
     b.set_defaults(fn=cmd_benchmark)
     s = sub.add_parser("serve-bench")
     s.add_argument("--n", type=int, default=3000)
     s.set_defaults(fn=cmd_serve_bench)
+    st = sub.add_parser("study")
+    st.add_argument("name", choices=STUDIES)
+    st.set_defaults(fn=cmd_study)
     args = ap.parse_args()
     args.fn(args)
 

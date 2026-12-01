@@ -49,8 +49,9 @@ The test set has only 75 frauds, so read these as directional.
    stays labeled legit. More reporting (a better MED flow) is worth more than a smarter training window.
 2. **A model only adapts to tactics it has seen.** In the ablation, every mule was a brand-new account before
    day 50. Recall fell from 98% to **36%** when the rings switched to old, bought accounts. With 25% old
-   accounts in the training period, recall held at ~90%. Recall partly recovered on days 57–62, probably as
-   shared DICT fraud marks on the new mules accumulated. That is a hypothesis, not something I measured.
+   accounts in the training period, recall held at ~90%. Recall partly recovered on days 57–62. I guessed
+   that DICT fraud marks were piling up on the new mules. [Study 2](docs/studies.md#2-retraining-cadence-after-a-tactic-change)
+   showed the guess was wrong: daily recall simply tracks the share of attacks that still used fresh mules.
 
    ![drift](reports/drift_recall.png)
 3. **Label-free monitoring is harder than it looks.** In the ablation, score PSI stayed at ~0.002 while recall
@@ -65,6 +66,23 @@ The test set has only 75 frauds, so read these as directional.
    and account age, and fraud marks. Modeling one bank's view made the metrics lower and honest.
 
 ![friction](reports/friction_vs_loss.png)
+
+## Follow-up studies
+
+Seven questions the first version left open, each answered with its own experiment. The full write-up with
+tables and caveats is in [docs/studies.md](docs/studies.md).
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | Can we learn from frauds that are never reported? | **Propagating DICT fraud marks to unreported payments to the same mule: PR-AUC 0.86 → 0.90**, about half the gap to the oracle. Textbook PU learning (Elkan-Noto) does nothing, because reporting depends on the scam type. |
+| 2 | How fast does retraining recover after a tactic change? | Daily retraining, skipping the 2 freshest days: post-drift recall 60% → 72% on unseen tactics, PR-AUC 0.870 → 0.887 on the main seeds. **The first 3 days are lost whatever the cadence**, because the labels do not exist yet. |
+| 3 | Can drift be detected without labels? | **Not reliably at one bank's volume.** Score PSI and adversarial validation alarm in every no-drift control world. Recall on fresh MED reports caught the collapse **1 day** after it started. |
+| 4 | What if the rings adapt to the model? | In a 5-generation game they move to old mule accounts, then to slow bursts. Retraining keeps a 6–8 point edge in R$ caught. The stealthiest tactic is barely used because it moves less money. |
+| 5 | Graph learning vs hand-built graph features? | Nightly risk PageRank adds nothing (0.836 vs 0.860), and **spectral embeddings memorize retired mule identities** (0.77). Real-time hand-built features win. |
+| 6 | How robust is the R$ policy? | Wrong cost assumptions cost < 1.5%. **Deciding per payment on expected cost (probability × amount) instead of on the score alone: +23% net R$**, with 92% of the fraud loss prevented instead of 74%. |
+| 7 | Does the recipe hold on a large real dataset? | On IEEE-CIS (590k real transactions, 4k test frauds): LightGBM 0.54 PR-AUC vs 0.18 for logistic regression, amount weighting helps a little, per-card history adds nothing on top of the vendor's velocity columns. **A random split reports 0.85 for the same model.** |
+
+![retraining](reports/retrain_cadence.png)
 
 ## How the data is made
 
@@ -115,6 +133,7 @@ pip install -e ".[serve,dev]"
 python -c "from sklearn.datasets import fetch_openml as f; import os; os.makedirs('data/raw', exist_ok=True); \
   f(data_id=1597, as_frame=True, parser='auto').frame.to_parquet('data/raw/creditcard_ulb.parquet')"
 ./scripts/run_all.sh      # every number above, ~6 min on a laptop
+./scripts/run_studies.sh  # the follow-up studies, ~1.5 h (IEEE-CIS: see docs/studies.md#7)
 python scripts/serve.py   # API on localhost:8000
 pytest
 ```
@@ -137,6 +156,8 @@ The burst is the signal.
   half exists.
 - `test_other_bank_payee_is_only_seen_through_dict`: the bank-perspective rule.
 - `test_reports_arrive_after_the_payment_and_not_all_frauds_are_reported`: the label model.
+- `test_label_propagation_only_uses_reports_known_at_cutoff` and `test_card_history_has_no_lookahead`: the
+  follow-up studies follow the same point-in-time rule.
 - `test_night_limit_respected_for_p2p`: this one caught a real simulator bug. A fraud burst that started at 19:58 did
   not re-check the limit after 20:00.
 
@@ -147,5 +168,8 @@ The burst is the signal.
 - Costs (friction R$1, wrongly blocked customer R$15, step-up effectiveness per scam) are assumptions. Changing them
   moves the thresholds, not the model.
 - The feature state is in-process. Production would back it with Redis/Aerospike and stream reports from MED/DICT.
-- No graph neural network. The graph signal is hand-built: mule pass-through, shared devices and shared fraud marks.
+- No graph neural network. Study 5 tested PageRank and spectral embeddings, and the hand-built, real-time graph
+  features won. An inductive GNN updated in streaming is still untested.
+- The adaptive-rings game uses one world per generation (~80 attacks per tactic), so per-tactic numbers
+  carry ±5–8 points of noise.
   A GNN is the obvious next experiment.

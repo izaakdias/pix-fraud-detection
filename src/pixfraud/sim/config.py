@@ -70,6 +70,12 @@ class SimConfig:
     report_delay_sigma: float = 1.0
     p_false_report: float = 0.0002  # "friendly fraud": a legit payment disputed
 
+    # Adaptive rings (study 4). A mix over simulator.TACTICS, drawn per attack before / after
+    # drift_start_day. None keeps the standard behavior, with the exact same random stream.
+    tactics_before_drift: dict[str, float] | None = None
+    tactics_after_drift: dict[str, float] | None = None
+    attack_scale_after_drift: float = 1.0  # more attacks after the drift, to measure each tactic
+
     # BCB nighttime rule: 20h-6h transfers between people capped at R$1,000 by default
     night_limit_brl: float = 1_000.0
     p_raised_night_limit: float = 0.08

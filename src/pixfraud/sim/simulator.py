@@ -28,6 +28,14 @@ HOUR = 3_600.0
 MIN = 60.0
 
 FRAUD_TYPES = ("social_engineering", "account_takeover", "fake_relative", "qr_tamper")
+# Evasion tactics a ring can pick per attack (only when SimConfig.tactics_* is set):
+#   baseline   the standard behavior
+#   aged_mule  receive on an old, bought account with an old key and some normal inbound history
+#   slow       at most 2 transfers, 30-180 min apart (beats velocity and burst features)
+#   mimic      each transfer capped near the victim's usual payment size (beats amount-vs-habit)
+#   rat        account takeover through remote access on the victim's own phone (no new device)
+#   combo      all of the above
+TACTICS = ("baseline", "aged_mule", "slow", "mimic", "rat", "combo")
 
 
 def _hour_profile(night_owl: bool) -> np.ndarray:
@@ -225,12 +233,19 @@ def simulate(cfg: SimConfig | None = None) -> SimOutput:
     mule_devices = [w.new_device() for _ in range(30)]  # one phone runs several mule accounts
 
     mule_state: dict[str, dict] = {}
+    tactic_mode = cfg.tactics_before_drift is not None or cfg.tactics_after_drift is not None
 
-    def get_mule(ts: float, typ: str) -> tuple[int, str]:
+    def get_mule(ts: float, typ: str, force_aged: bool = False) -> tuple[int, str]:
         drifted = cfg.drift_start_day is not None and ts >= cfg.drift_start_day * DAY
-        st = mule_state.get(typ)
+        slot = f"{typ}:aged" if force_aged else typ
+        st = mule_state.get(slot)
         if st is None or st["left"] <= 0 or (drifted and not st["post_drift"]):
-            aged = rng.random() < (cfg.p_aged_mule_after_drift if drifted else cfg.p_aged_mule_before_drift)
+            if force_aged:
+                aged = True
+            else:
+                # with explicit tactics, the drift is the tactic mix itself, not a higher aged share
+                p_after = cfg.p_aged_mule_before_drift if tactic_mode else cfg.p_aged_mule_after_drift
+                aged = rng.random() < (p_after if drifted else cfg.p_aged_mule_before_drift)
             if aged:  # bought/rented old accounts with old CPF/phone keys
                 created = ts - rng.uniform(200, 2_000) * DAY
                 aid = w.add_account("mule", created)
@@ -264,7 +279,7 @@ def simulate(cfg: SimConfig | None = None) -> SimOutput:
                 "post_drift": drifted,
                 "device": int(rng.choice(mule_devices)),
             }
-            mule_state[typ] = st
+            mule_state[slot] = st
         st["left"] -= 1
         return st["aid"], st["key"]
 
@@ -288,9 +303,14 @@ def simulate(cfg: SimConfig | None = None) -> SimOutput:
         drifted = cfg.drift_start_day is not None and d >= cfg.drift_start_day
         rates = cfg.drift_attacks_per_day if drifted else cfg.attacks_per_day
         for typ in FRAUD_TYPES:
-            for _ in range(rng.poisson(rates[typ] * scale)):
+            for _ in range(
+                rng.poisson(rates[typ] * scale * (cfg.attack_scale_after_drift if drifted else 1.0))
+            ):
                 attack_id += 1
                 i = int(rng.choice(established))
+                mix = cfg.tactics_after_drift if drifted else cfg.tactics_before_drift
+                tactic = _draw_tactic(rng, mix) if mix else "baseline"
+                combo = tactic == "combo"
                 victim = int(cust_ids[i])
                 limit = w.accounts[victim]["night_limit"]
                 if typ == "social_engineering":
@@ -307,7 +327,10 @@ def simulate(cfg: SimConfig | None = None) -> SimOutput:
                     cap = limit if is_night(t) else 20_000
                     balance = rng.lognormal(np.log(3_000 * income[i]), 0.7)
                     parts = np.minimum(balance * rng.dirichlet(np.ones(k)) * 0.95, cap * 0.98)
-                    dev, channel = int(rng.choice(ring_devices)), "key"
+                    if tactic in ("rat", "combo"):  # remote access: the victim's own phone
+                        dev, channel = device_at(i, t), "key"
+                    else:
+                        dev, channel = int(rng.choice(ring_devices)), "key"
                 elif typ == "fake_relative":
                     t = d * DAY + rng.uniform(8, 22) * HOUR
                     k = 1 if rng.random() < 0.75 else 2
@@ -320,16 +343,27 @@ def simulate(cfg: SimConfig | None = None) -> SimOutput:
                     dev, channel = device_at(i, t), "qr"
                 if is_night(t) and channel == "key":
                     parts = np.minimum(parts, limit * 0.98)
-                mule, mkey = get_mule(t, typ)
+                if tactic == "slow" or combo:
+                    if len(parts) > 2:  # same money in at most two transfers
+                        parts = np.array([parts[: len(parts) // 2].sum(), parts[len(parts) // 2 :].sum()])
+                if tactic == "mimic" or combo:
+                    parts = np.minimum(parts, 2.0 * 80 * income[i])  # near what the victim usually pays
+                mule, mkey = get_mule(t, typ, force_aged=tactic == "aged_mule" or combo)
                 ts = t
                 positions = []
                 for amt in parts:
                     if is_night(ts) and channel == "key":  # each transfer of a burst checks the rule
                         amt = min(amt, limit * 0.98)
                     positions.append(len(w.tx))
-                    w.tx.append(_tx(ts, victim, mkey, mule, float(amt), dev, channel, typ, attack_id, 1))
+                    w.tx.append(
+                        _tx(ts, victim, mkey, mule, float(amt), dev, channel, typ, attack_id, 1, tactic)
+                    )
                     forward(mule, ts, float(amt))
-                    ts += rng.uniform(1, 12) * MIN
+                    ts += (
+                        rng.uniform(30, 180) * MIN
+                        if (tactic == "slow" or combo)
+                        else rng.uniform(1, 12) * MIN
+                    )
                 if rng.random() < cfg.p_report[typ]:
                     med = cfg.report_delay_median_h * (0.3 if typ == "account_takeover" else 1.0)
                     delay = rng.lognormal(np.log(med), cfg.report_delay_sigma) * HOUR
@@ -372,6 +406,7 @@ def simulate(cfg: SimConfig | None = None) -> SimOutput:
         "typology",
         "attack_id",
         "is_fraud",
+        "tactic",
     ]
     return SimOutput(
         accounts=pd.DataFrame(w.accounts),
@@ -382,7 +417,25 @@ def simulate(cfg: SimConfig | None = None) -> SimOutput:
     )
 
 
-def _tx(ts, payer, payee_key, payee, amount, device, channel, typology="legit", attack_id=0, is_fraud=0):
+def _draw_tactic(rng: np.random.Generator, mix: dict[str, float]) -> str:
+    names = list(mix)
+    p = np.array([mix[n] for n in names], dtype=float)
+    return names[int(rng.choice(len(names), p=p / p.sum()))]
+
+
+def _tx(
+    ts,
+    payer,
+    payee_key,
+    payee,
+    amount,
+    device,
+    channel,
+    typology="legit",
+    attack_id=0,
+    is_fraud=0,
+    tactic="none",
+):
     return {
         "ts": float(ts),
         "payer_id": int(payer),
@@ -394,4 +447,5 @@ def _tx(ts, payer, payee_key, payee, amount, device, channel, typology="legit", 
         "typology": typology,
         "attack_id": int(attack_id),
         "is_fraud": int(is_fraud),
+        "tactic": tactic,
     }

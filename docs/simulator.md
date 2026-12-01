@@ -35,6 +35,14 @@ bought accounts, with old CPF/phone keys and some normal-looking inbound history
 **Night limit.** From 20h to 6h, person-to-person transfers are capped at R$1,000 unless the customer raised
 the limit (8%). Both legit users and fraudsters respect it, and the tests check it per transfer.
 
+## Evasion tactics (optional)
+
+`SimConfig.tactics_before_drift` and `tactics_after_drift` give the rings a mix of evasion tactics, drawn per attack:
+`baseline`, `aged_mule` (old bought account), `slow` (at most 2 transfers, 30–180 min apart), `mimic` (each transfer
+near the victim's usual size), `rat` (account takeover from the victim's own phone) and `combo` (all of them). When
+both are `None`, the default, the simulator produces exactly the same stream as before. They are used by the
+adaptive-rings study ([studies.md §4](studies.md#4-rings-that-adapt-to-the-model)).
+
 ## Labels: late, incomplete, noisy
 
 - A victim reports through MED with probability 50–90%, depending on the typology. The report arrives after a

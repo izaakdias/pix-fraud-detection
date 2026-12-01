@@ -1,0 +1,113 @@
+{
+  "dataset": "IEEE-CIS Fraud Detection (OpenML 46858), chronological 70/10/20 split by TransactionDT",
+  "rows": {
+    "train": 413378,
+    "valid": 59054,
+    "test": 118108
+  },
+  "test_frauds": 4064,
+  "fraud_rate": 0.03499000914417313,
+  "logistic_regression": {
+    "pr_auc": 0.1830049149808298,
+    "roc_auc": 0.8059633395485291,
+    "recall_at_1%_alerts": 0.03395669291338583,
+    "value_recall_at_1%_alerts": 0.015831992765464147,
+    "recall_at_5%_alerts": 0.3882874015748031,
+    "value_recall_at_5%_alerts": 0.2981961784821809
+  },
+  "lightgbm": {
+    "pr_auc": {
+      "mean": 0.5398,
+      "std": 0.0024
+    },
+    "roc_auc": {
+      "mean": 0.9031,
+      "std": 0.0025
+    },
+    "recall_at_1%_alerts": {
+      "mean": 0.2564,
+      "std": 0.0007
+    },
+    "value_recall_at_1%_alerts": {
+      "mean": 0.1636,
+      "std": 0.004
+    },
+    "recall_at_5%_alerts": {
+      "mean": 0.5813,
+      "std": 0.0034
+    },
+    "value_recall_at_5%_alerts": {
+      "mean": 0.5552,
+      "std": 0.0081
+    }
+  },
+  "lightgbm_amount_weighted": {
+    "pr_auc": {
+      "mean": 0.5444,
+      "std": 0.0001
+    },
+    "roc_auc": {
+      "mean": 0.9035,
+      "std": 0.0006
+    },
+    "recall_at_1%_alerts": {
+      "mean": 0.2584,
+      "std": 0.0001
+    },
+    "value_recall_at_1%_alerts": {
+      "mean": 0.167,
+      "std": 0.0033
+    },
+    "recall_at_5%_alerts": {
+      "mean": 0.5888,
+      "std": 0.0031
+    },
+    "value_recall_at_5%_alerts": {
+      "mean": 0.559,
+      "std": 0.0033
+    }
+  },
+  "history_gain_share": 0.08268260925259577,
+  "history_gain_rank": {
+    "card_n_prev": 11,
+    "card_secs_since_prev_log": 22,
+    "card_amt_vs_mean": 13,
+    "card_amt_vs_max": 12,
+    "card_n_prev_24h": 43,
+    "card_n_emaildomains_prev": 25
+  },
+  "lightgbm + card history": {
+    "pr_auc": {
+      "mean": 0.539,
+      "std": 0.0025
+    },
+    "roc_auc": {
+      "mean": 0.9036,
+      "std": 0.0005
+    },
+    "recall_at_1%_alerts": {
+      "mean": 0.2559,
+      "std": 0.0007
+    },
+    "value_recall_at_1%_alerts": {
+      "mean": 0.1624,
+      "std": 0.0004
+    },
+    "recall_at_5%_alerts": {
+      "mean": 0.585,
+      "std": 0.0015
+    },
+    "value_recall_at_5%_alerts": {
+      "mean": 0.5364,
+      "std": 0.0045
+    }
+  },
+  "lightgbm_random_split (optimistic)": {
+    "pr_auc": 0.8466547536029126,
+    "roc_auc": 0.9691764795898553,
+    "recall_at_1%_alerts": 0.28788621873467385,
+    "value_recall_at_1%_alerts": 0.2026908300043266,
+    "recall_at_5%_alerts": 0.8384011770475723,
+    "value_recall_at_5%_alerts": 0.823840815753087
+  }
+}
